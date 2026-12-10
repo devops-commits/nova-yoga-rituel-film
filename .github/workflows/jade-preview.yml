@@ -1,0 +1,44 @@
+name: Assembler l’aperçu Jade
+on:
+  push:
+    branches: [codex/preparation-apercu-jade-55]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          set -eu
+          python3 - <<'PY'
+          import subprocess as sp, urllib.request as net, urllib.parse as url
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor
+          from hashlib import sha1
+          def write(row):
+              meta, name = row.split('\t')
+              checksum = meta.split()[2]
+              path = Path(name)
+              def good(b): return sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==checksum
+              if path.exists() and good(path.read_bytes()): return
+              old=sp.run(['git','cat-file','blob',checksum],stdout=sp.PIPE,stderr=sp.DEVNULL)
+              b=old.stdout if old.returncode==0 else net.urlopen('https://nova-yoga-accompagnements-parcours.jadetran146119.chatgpt.site/'+url.quote(str(path.relative_to('apercu-jade'))),timeout=45).read()
+              assert good(b),name
+              path.parent.mkdir(parents=True,exist_ok=True)
+              path.write_bytes(b)
+          with ThreadPoolExecutor(5) as pool: list(pool.map(write,Path('.jade-files').read_text().splitlines()))
+          PY
+          git add -f apercu-jade
+          dir=$(git write-tree)
+          expected=$(git rev-parse "$dir:apercu-jade")
+          test "$expected" = "29e221f3f9e8d2e7f4d8bce6abc6551fbf79f146"
+          dest=$(git rev-parse origin/gh-pages)
+          git read-tree "$dest"
+          git read-tree --prefix=apercu-jade/ "$expected"
+          git config user.name "Nova Yoga Preview"
+          git config user.email "noreply@github.com"
+          commit=$(git commit-tree "$(git write-tree)" -p "$dest" -m 'Publier l’aperçu cinématique de Jade')
+          git push origin "$commit:gh-pages"

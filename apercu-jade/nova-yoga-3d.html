@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sous la peau · Nova Yoga</title><meta name="description" content="Une promenade en trois dimensions à travers les sept entrées de Nova Yoga.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="experience/exploration/walk.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script></head>
+<body>
+<section id="film-intro" aria-label="Film Sous la peau" hidden>
+<video playsinline muted preload="none" aria-label="Sous la peau, le film"></video>
+<div class="film-intro-actions">
+<p id="film-intro-status" role="status"></p>
+<button id="film-intro-play" type="button" hidden>Lancer le film</button>
+<button id="film-intro-skip" type="button">Passer le film</button>
+</div>
+</section>
+<main id="expedition" aria-label="Sous la peau, exploration en trois dimensions">
+<canvas id="view" tabindex="0" aria-label="Monde 3D. Flèches pour avancer, reculer et tourner. Glissez pour regarder."></canvas>
+<header><a target="_top" href="edition.html" class="brand" aria-label="Nova Yoga, accueil"><img src="images/nova-yoga-logo.svg" alt="Nova Yoga"></a>
+<nav><button id="macro" aria-label="Observer de près" aria-pressed="false" title="Observer de près (F)" disabled>Loupe</button><button id="mapButton">Carte</button><button id="helpButton" aria-label="Commandes de navigation">?</button></nav></header>
+<div id="compass" aria-hidden="true"><span></span><b>N</b><span></span></div>
+<div id="aim" aria-hidden="true"></div><div id="marker" aria-hidden="true" hidden></div>
+<section class="caption"><p id="chapter">Sous la peau</p><h1 id="place">Au bord du lac</h1>
+<p id="hint" role="status">Préparation du paysage…</p><button id="gesture" hidden></button></section>
+<div id="stick" role="group" aria-label="Manette tactile de déplacement"><span id="knob"></span></div>
+<button id="walkHelp" aria-label="Voir les commandes de déplacement">↕ &nbsp; Marcher <i></i> Glisser pour regarder</button>
+<dialog id="panel"><div class="panel-head"><span>Nova Yoga</span><button id="close" aria-label="Fermer">×</button></div><div id="panelContent"></div></dialog>
+<noscript><p class="fallback"><a target="_top" href="edition.html#portes">Découvrir les sept entrées en lecture</a></p></noscript>
+</main><script src="routes-data.js"></script><script type="module" src="experience/exploration/walk.js"></script>
+</body></html>
