@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290" width="320" height="290" role="img"><title>Se déposer</title><defs>
+ <radialGradient id="amb"><stop offset="0%" stop-color="#D8B9A5" stop-opacity=".21"/><stop offset="65%" stop-color="#A9B5A2" stop-opacity=".07"/><stop offset="100%" stop-color="#203F36" stop-opacity="0"/></radialGradient>
+ <radialGradient id="halo"><stop offset="0%" stop-color="#FFF7E9"/><stop offset="42%" stop-color="#FFF7E9" stop-opacity=".96"/><stop offset="68%" stop-color="#DDB3A5" stop-opacity=".8"/><stop offset="85%" stop-color="#DDB3A5" stop-opacity=".37"/><stop offset="100%" stop-color="#DDB3A5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="pink"><stop offset="0%" stop-color="#FFF7E9" stop-opacity=".98"/><stop offset="48%" stop-color="#F4D7CA" stop-opacity=".92"/><stop offset="78%" stop-color="#DDB3A5" stop-opacity=".52"/><stop offset="100%" stop-color="#DDB3A5" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x1="0%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#F8DFB6"/><stop offset="32%" stop-color="#CC9669"/><stop offset="62%" stop-color="#AD6840"/><stop offset="100%" stop-color="#F5D5B2"/></linearGradient>
+ <linearGradient id="veil" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFF7E9" stop-opacity=".12"/><stop offset="100%" stop-color="#E5AB98" stop-opacity=".64"/></linearGradient>
+ <radialGradient id="softstar"><stop offset="0%" stop-color="#FFF9E9" stop-opacity=".9"/><stop offset="45%" stop-color="#F7E8D3" stop-opacity=".45"/><stop offset="100%" stop-color="#F7E8D3" stop-opacity=".06"/></radialGradient>
+ <linearGradient id="starlines" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D2AB87" stop-opacity=".3"/><stop offset="45%" stop-color="#E4BE96" stop-opacity=".94"/><stop offset="100%" stop-color="#B98158" stop-opacity=".5"/></linearGradient></defs><ellipse cx="160" cy="145" rx="159" ry="144" fill="url(#amb)"/><circle cx="160" cy="143" r="119" fill="url(#pink)"/><path d="M160 232 Q30 220 39 130 Q126 146 160 232Z" fill="url(#veil)" stroke="#F5DBCB" stroke-width=".6"/>
+  <path d="M160 232 Q290 220 281 130 Q194 146 160 232Z" fill="url(#veil)" stroke="#F5DBCB" stroke-width=".6"/>
+  <path d="M160 234 Q69 174 89 111 Q154 141 160 234Z" fill="url(#veil)"/>
+  <path d="M160 234 Q251 174 231 111 Q166 141 160 234Z" fill="url(#veil)"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="1.8" stroke-linecap="round">
+  <path d="M160 54 C137 54 137 87 151 99 C155 105 152 109 143 115 C118 126 126 155 109 179 C97 195 81 198 67 207"/>
+  <path d="M160 54 C183 54 183 87 169 99 C165 105 168 109 177 115 C202 126 194 155 211 179 C223 195 239 198 253 207"/>
+  <path d="M135 134 C131 169 133 187 160 202 C187 187 189 169 185 134"/>
+  <path d="M160 211 C128 190 78 189 67 207 C47 238 120 243 160 211 C200 179 273 176 253 207 C237 239 193 236 160 211"/></g>
+  <path d="M160 238 Q162 252 175 254 Q162 256 160 270 Q158 256 145 254 Q158 252 160 238Z" fill="url(#gold)"/></svg>
