@@ -1,0 +1,48 @@
+#archives-nova{--archive-ground:#e7ece4;--archive-ink:#23473b;--archive-line:#c7d1c4;background:linear-gradient(180deg,var(--archive-ground),#f8f5ee 36rem);color:var(--archive-ink);padding:clamp(1.35rem,4vw,3.6rem) clamp(1rem,5vw,5rem) clamp(3rem,7vw,6rem);}
+#archives-nova[data-collection="stages-retraites"]{--archive-ground:#f0e4de;--archive-line:#ddcec4;}
+#archives-nova .ny-shell{max-width:72rem;margin-inline:auto;}
+#archives-nova a{color:#305246;text-underline-offset:.24em;}
+#archives-nova .ny-label{font:650 .78rem/1.4 var(--mu);letter-spacing:.16em;text-transform:uppercase;color:#795646;}
+#archives-nova .ny-back,#archives-nova .ny-switch,#archives-nova .ny-discover{display:inline-flex;align-items:center;min-height:44px;text-align:left;font:600 .95rem/1.4 var(--mu);border:0;background:none;padding:0;color:var(--archive-ink);}
+#archives-nova .ny-back{text-decoration:none}
+#archives-nova .ny-back:hover,#archives-nova .ny-discover:hover{text-decoration:underline}
+#archives-nova :is(a,button,summary):focus-visible{outline:2px solid #365c50;outline-offset:4px}
+#archives-nova .ny-list-head,#archives-nova .ny-detail-head{margin:clamp(1.3rem,3.5vw,3rem) 0 clamp(1.4rem,3vw,2.6rem);}
+#archives-nova h1{font-size:clamp(2.65rem,6vw,4.9rem);line-height:1.04;margin:.55rem 0 .75rem;max-width:21ch;color:var(--archive-ink);}
+#archives-nova h1:focus{outline:none}
+#archives-nova .ny-list-meta{display:flex;align-items:center;gap:.25rem 1.5rem;flex-wrap:wrap;border-top:1px solid var(--archive-line);padding-top:.3rem;margin-top:1.2rem;font:500 .94rem/1.55 var(--mu);}
+#archives-nova .ny-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;}
+#archives-nova .ny-card{display:grid;grid-template-columns:minmax(6rem,.64fr) minmax(0,1fr);background:#fffdf8;border:1px solid var(--archive-line);border-radius:5px;overflow:hidden;min-width:0;}
+#archives-nova .ny-thumb{background:#f0eee7;display:grid;place-items:center;padding:.7rem;min-width:0;}
+#archives-nova .ny-thumb img{width:100%;height:clamp(10rem,20vw,16rem);object-fit:contain;}
+#archives-nova .ny-card-copy{padding:clamp(1rem,2.5vw,1.65rem);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0;}
+#archives-nova .ny-text-card .ny-card-copy{grid-column:1/-1;}
+#archives-nova .ny-card h2{font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.13;margin:.45rem 0 .55rem;}
+#archives-nova .ny-card p{margin:0;color:#315449;}
+#archives-nova .ny-card p + p{margin-top:.45rem;}
+html.nova-type #archives-nova p.ny-date{font:600 .83rem/1.52 var(--mu)!important;color:#775544;letter-spacing:normal!important;margin:0;}
+#archives-nova .ny-discover{margin-top:.3rem;text-decoration:underline;}
+#archives-nova .ny-return{margin:2rem 0 0;padding:.8rem 0 0;border-top:1px solid var(--archive-line);background:transparent;text-align:left;}
+#archives-nova .ny-sheet .ny-shell{max-width:54rem;}
+#archives-nova .ny-detail-head h1{font-size:clamp(2.35rem,5.8vw,4.45rem);}
+#archives-nova figure{margin:0;}
+#archives-nova .ny-opening,#archives-nova .ny-document{max-width:46rem;margin:1.4rem auto 2rem;}
+#archives-nova .ny-image-link{display:block;background:#f3f0e7;border:1px solid var(--archive-line);border-radius:3px;overflow:hidden;}
+#archives-nova .ny-image-link img{width:100%;height:auto;object-fit:contain;max-height:min(68vh,38rem);}
+#archives-nova figcaption{font:400 .88rem/1.55 var(--texte-lecture);color:#486356;padding:.5rem .06rem 0;}
+#archives-nova .ny-prose,#archives-nova .ny-documents,#archives-nova .ny-moments,#archives-nova .ny-links,#archives-nova .ny-provenance{max-width:68ch;margin-inline:auto;}
+#archives-nova .ny-prose p{margin:0 0 1.15em;color:#315449;}
+#archives-nova .ny-prose h2,#archives-nova .ny-moments h2{margin:1.55em 0 .45em;font-size:clamp(1.7rem,3.7vw,2.4rem);line-height:1.15;}
+#archives-nova .ny-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1.3rem 1rem;}
+#archives-nova .ny-gallery img{height:14.5rem;}
+#archives-nova .ny-links{display:flex;flex-wrap:wrap;gap:.45rem 1.3rem;border-top:1px solid var(--archive-line);margin-top:2rem;padding:1rem 0 .25rem;}
+#archives-nova .ny-links a,#archives-nova .ny-provenance a{display:inline-flex;align-items:center;min-height:44px;font-size:.94rem;}
+#archives-nova .ny-provenance{padding-top:.7rem;color:#4b6358;}
+#archives-nova .ny-provenance summary{font:500 .92rem/1.6 var(--mu)!important;cursor:pointer;padding:.5rem 0;}
+#archives-nova .ny-provenance a{display:block;padding:.45rem 0;}
+#archives-nova .ny-zoom{background:#fffdf8;border:1px solid var(--archive-line);border-radius:5px;padding:1rem;color:#26473b;max-width:min(92vw,65rem);max-height:92vh;}
+#archives-nova .ny-zoom::backdrop{background:rgba(24,46,38,.78);}
+#archives-nova .ny-zoom img{max-height:71vh;max-width:100%;object-fit:contain;margin:auto;}
+#archives-nova .ny-close{display:block;margin:0 0 .5rem auto;border:1px solid var(--archive-line);border-radius:2rem;background:#f8f5ee;color:#315449;padding:.45rem 1rem;min-height:44px;}
+@media(max-width:900px){#archives-nova .ny-grid{grid-template-columns:minmax(0,1fr);}#archives-nova .ny-card{grid-template-columns:minmax(7rem,.52fr) minmax(0,1fr);}}
+@media(max-width:540px){#archives-nova{padding-inline:1rem;}#archives-nova .ny-grid{gap:.8rem;}#archives-nova .ny-card{grid-template-columns:clamp(5rem,26vw,7rem) minmax(0,1fr);}#archives-nova .ny-thumb{padding:.35rem;}#archives-nova .ny-thumb img{height:auto;max-height:11.5rem;}#archives-nova .ny-card-copy{padding:.9rem .85rem .65rem;}#archives-nova .ny-card h2{font-size:1.52rem;}#archives-nova .ny-list-meta{justify-content:space-between;gap:0 .5rem;}#archives-nova .ny-gallery{grid-template-columns:minmax(0,1fr);}#archives-nova .ny-gallery img{height:auto;max-height:24rem;}}

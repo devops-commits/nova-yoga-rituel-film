@@ -1,0 +1,24 @@
+#email2-validated .edition-invitation {
+  border-collapse: separate;
+  padding: 0;
+  table-layout: fixed;
+  overflow-wrap: anywhere;
+}
+
+#email2-validated .edition-invitation table {
+  border-spacing: 0;
+}
+
+#email2-validated .edition-invitation .letter-link:focus-visible {
+  outline: 3px solid #9d633d;
+  outline-offset: 3px;
+}
+
+@media (max-width: 400px) {
+  #email2-validated .edition-invitation .letter-band {
+    padding: 14px 12px !important;
+  }
+  #email2-validated .edition-invitation h3 {
+    font-size: 23px !important;
+  }
+}

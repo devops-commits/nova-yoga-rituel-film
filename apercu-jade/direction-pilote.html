@@ -1,0 +1,7 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nova Yoga · Les parcours</title></head><body><a href="edition.html?parcours=4.2#direction">Ouvrir le parcours « Après le froid »</a><script>
+const destination = new URL('edition.html', location.href);
+destination.search = location.search;
+destination.hash = location.hash || '#direction';
+if (!destination.search && destination.hash === '#direction') destination.searchParams.set('parcours', '4.2');
+location.replace(destination.href);
+</script></body></html>

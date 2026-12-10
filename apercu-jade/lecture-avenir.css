@@ -1,0 +1,30 @@
+/* Étude privée Nova Yoga : styles de lecture uniquement. */
+html.lecture-avenir { --texte-lecture: "Avenir Next", "Segoe UI", Arial, sans-serif; }
+html.nova-type.lecture-avenir .screen :is(p, li, dd, .practice-tag-copy, .accordion-teaser):not(:where(#lettre-jade *,.lead,.breath,.opening,.question,.email-route-opening,.final-word,.practice-signature,.bio-suite,.meet-lead,.fragment-quote,.invitation,.instagram-modal-title,.letter-label,#email1-support-title,.eyebrow,.kicker,.carnet-status,.door-cta,.carnet-download-note,.form-note,.note,nav *,blockquote *,h1 *,h2 *,h3 *,h4 *,.btn *,.letter-action *,.back *,.door-cta *,.practice-tag-link *)) {
+  font-family: var(--texte-lecture) !important;
+  font-size: clamp(1rem, .96rem + .17vw, 1.09rem) !important;
+  line-height: 1.65 !important;
+  letter-spacing: normal !important;
+  text-align: left;
+}
+/* Keep deliberate emphasis, headings, and quotations in their original roles. */
+html.nova-type.lecture-avenir .screen :is(p, li, dd, .practice-tag-copy, .accordion-teaser):not(:where(#lettre-jade *,.lead,.breath,.opening,.question,.email-route-opening,.final-word,.practice-signature,.bio-suite,.meet-lead,.fragment-quote,.invitation,.instagram-modal-title,.letter-label,#email1-support-title,.eyebrow,.kicker,.carnet-status,.door-cta,.carnet-download-note,.form-note,.note,nav *,blockquote *,h1 *,h2 *,h3 *,h4 *,.btn *,.letter-action *,.back *,.door-cta *,.practice-tag-link *)):not(.accordion-teaser) { font-weight:400; }
+html.nova-type.lecture-avenir .screen :where(.script,.source-copy,.bio-copy,.mail-body,.testimonial-copy,.carnet-written-copy,.carnet-chapter,.practice-step,.practice-keep,.welcome-copy,.reading,.form-intro) p + p:not(:where(#lettre-jade *,.lead,.breath,.opening,.question,.email-route-opening,.final-word,.practice-signature,.bio-suite,.meet-lead,.fragment-quote,.invitation,.instagram-modal-title,.letter-label,#email1-support-title,.eyebrow,.kicker,.carnet-status,.door-cta,.carnet-download-note,.form-note,.note,nav *,blockquote *,h1 *,h2 *,h3 *,h4 *,.btn *,.letter-action *,.back *,.door-cta *,.practice-tag-link *)) {
+  margin-block-start:1.35em !important;
+}
+/* Only surfaces with a known pale background receive this colour. Dark sections
+   (e.g. route tools, tinted image panels) retain their existing light ink. */
+html.nova-type.lecture-avenir .screen :is(.welcome-copy,.accompaniment-intro,.source-copy,.bio-copy,.testimonial-copy,.experience-paper,.mail-body,.carnet-written-copy,.carnet-chapter,.practice-step,.reader-shell,.doors-welcome-video,.offer-head,.offer-card,.letter-ground,.about-copy) :is(p, li, dd, .practice-tag-copy, .accordion-teaser):not(:where(#lettre-jade *,.lead,.breath,.opening,.question,.email-route-opening,.final-word,.practice-signature,.bio-suite,.meet-lead,.fragment-quote,.invitation,.instagram-modal-title,.letter-label,#email1-support-title,.eyebrow,.kicker,.carnet-status,.door-cta,.carnet-download-note,.form-note,.note,nav *,blockquote *,h1 *,h2 *,h3 *,h4 *,.btn *,.letter-action *,.back *,.door-cta *,.practice-tag-link *)):not(:where(.route-tools *,.route-supports *,.practice-keep *,.source-vignette *)) {
+  color:#315449;
+}
+/* Secondary notes retain their own scale and editorial hierarchy. */
+html.nova-type.lecture-avenir .screen :is(.note,.carnet-download-note,.form-note) { font-family: var(--texte-lecture) !important; }
+/* The homepage declares its inks by ID, so match these two pale surfaces explicitly. */
+html.lecture-avenir #accueil .welcome-copy p:not(.breath):not(.invitation),
+html.lecture-avenir #accueil .foundation p { color:#315449; }
+@media(min-width:850px){
+  html.lecture-avenir .screen :is(.source-copy,.bio-copy,.script,.carnet-written-copy,.testimonial-copy) p:not(.lead) { max-inline-size:72ch; }
+}
+/* Give the all-caps direction its small-screen gutter too, keeping the existing
+   size and the whole word on one line. */
+@media(max-width:350px){html.lecture-avenir #selected-direction{margin-inline:-20px;text-align:center}}

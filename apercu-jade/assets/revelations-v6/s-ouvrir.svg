@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290" width="320" height="290" role="img"><title>S’ouvrir</title><defs>
+ <radialGradient id="amb"><stop offset="0%" stop-color="#C5ADCD" stop-opacity=".26"/><stop offset="65%" stop-color="#C5ADCD" stop-opacity=".07"/><stop offset="100%" stop-color="#203F36" stop-opacity="0"/></radialGradient>
+ <radialGradient id="halo"><stop offset="0%" stop-color="#FCEDF4"/><stop offset="42%" stop-color="#FCEDF4" stop-opacity=".96"/><stop offset="68%" stop-color="#C5ADCD" stop-opacity=".8"/><stop offset="85%" stop-color="#C5ADCD" stop-opacity=".37"/><stop offset="100%" stop-color="#C5ADCD" stop-opacity="0"/></radialGradient>
+ <radialGradient id="pink"><stop offset="0%" stop-color="#FFF7E9" stop-opacity=".98"/><stop offset="48%" stop-color="#F4D7CA" stop-opacity=".92"/><stop offset="78%" stop-color="#DDB3A5" stop-opacity=".52"/><stop offset="100%" stop-color="#DDB3A5" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x1="0%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#F8DFB6"/><stop offset="32%" stop-color="#CC9669"/><stop offset="62%" stop-color="#AD6840"/><stop offset="100%" stop-color="#F5D5B2"/></linearGradient>
+ <linearGradient id="veil" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FCEDF4" stop-opacity=".12"/><stop offset="100%" stop-color="#C5ACCB" stop-opacity=".64"/></linearGradient>
+ <radialGradient id="softstar"><stop offset="0%" stop-color="#FFF9E9" stop-opacity=".9"/><stop offset="45%" stop-color="#F7E8D3" stop-opacity=".45"/><stop offset="100%" stop-color="#F7E8D3" stop-opacity=".06"/></radialGradient>
+ <linearGradient id="starlines" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D2AB87" stop-opacity=".3"/><stop offset="45%" stop-color="#E4BE96" stop-opacity=".94"/><stop offset="100%" stop-color="#B98158" stop-opacity=".5"/></linearGradient></defs><ellipse cx="160" cy="145" rx="159" ry="144" fill="url(#amb)"/><circle cx="160" cy="143" r="120" fill="url(#halo)"/><g transform="translate(160 0) scale(-1 1)"><path d="M145 66 C133 127 65 109 38 163 Q15 207 9 220 Q28 194 45 155 C72 108 137 127 145 66Z" fill="url(#gold)"/>
+  <path d="M137 111 C111 157 71 131 44 173 Q26 204 17 216 C37 196 40 174 64 160 C95 142 129 151 137 111Z" fill="url(#gold)"/>
+  <path d="M121 151 C94 183 75 160 50 192 Q33 216 26 216 Q43 212 57 193 C83 166 108 184 121 151Z" fill="url(#gold)"/>
+  <path d="M103 189 Q79 215 46 208 Q67 205 79 198 T103 189Z" fill="url(#gold)" opacity=".83"/>
+  <path d="M145 66 Q123 126 67 134 Q32 160 9 220 Q50 179 94 166 Q133 145 145 66Z" fill="url(#veil)" opacity=".43"/>
+  <path d="M137 111 Q111 165 68 173 Q38 193 26 216 Q67 211 100 190 Q126 164 137 111Z" fill="#E3C9DE" opacity=".24"/></g><g transform="translate(160 0) scale(1 1)"><path d="M145 66 C133 127 65 109 38 163 Q15 207 9 220 Q28 194 45 155 C72 108 137 127 145 66Z" fill="url(#gold)"/>
+  <path d="M137 111 C111 157 71 131 44 173 Q26 204 17 216 C37 196 40 174 64 160 C95 142 129 151 137 111Z" fill="url(#gold)"/>
+  <path d="M121 151 C94 183 75 160 50 192 Q33 216 26 216 Q43 212 57 193 C83 166 108 184 121 151Z" fill="url(#gold)"/>
+  <path d="M103 189 Q79 215 46 208 Q67 205 79 198 T103 189Z" fill="url(#gold)" opacity=".83"/>
+  <path d="M145 66 Q123 126 67 134 Q32 160 9 220 Q50 179 94 166 Q133 145 145 66Z" fill="url(#veil)" opacity=".43"/>
+  <path d="M137 111 Q111 165 68 173 Q38 193 26 216 Q67 211 100 190 Q126 164 137 111Z" fill="#E3C9DE" opacity=".24"/></g><circle cx="160" cy="36" r="1.5" fill="url(#gold)"/><circle cx="160" cy="49" r="2.15" fill="url(#gold)"/><circle cx="160" cy="63" r="2.8" fill="url(#gold)"/><path d="M160 94 Q162 110 179 113 Q162 116 160 132 Q158 116 141 113 Q158 110 160 94Z" fill="url(#gold)"/></svg>

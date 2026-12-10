@@ -1,0 +1,86 @@
+/* Deux entrées dans la pratique, depuis l’accueil. */
+#accompagnement-intro .v9-separateur { display:block; width:10rem; height:auto; margin:2rem auto 0; }
+#accompagnement-intro .living-links { max-width:38rem; gap:.85rem; margin:1.6rem auto 0; }
+#accompagnement-intro .living-links .btn { background:#203f36; border:1px solid #203f36; }
+#accompagnement-intro .living-links .v9-contour { background:transparent; color:#203f36 !important; }
+#accompagnement-intro #living-formats { margin-top:1.15rem; }
+#accompagnements .v9-entree > a { width:100%; min-height:100%; text-decoration:none; }
+
+/* Page dédiée. Les sélecteurs restent limités aux rencontres individuelles. */
+#accompagnement { background:#faf7f1; color:#203f36; padding:0; }
+#accompagnement .v9-lecture { max-width:73rem; margin:auto; padding:clamp(1.25rem,5vw,4rem) clamp(1rem,4vw,3.5rem) clamp(3rem,6vw,6rem); }
+#accompagnement .major + .major { margin-top:clamp(3rem,6vw,5rem); }
+#accompagnement .center { text-align:center; }
+#accompagnement h1, #accompagnement h2, #accompagnement h3, #accompagnement h4 { color:inherit; margin:0 0 .55em; line-height:1.13; font-family:var(--cg),Georgia,serif; font-weight:500; text-wrap:balance; }
+#accompagnement h1 { font-size:clamp(2.6rem,5.5vw,4.75rem); }
+#accompagnement h2 { font-size:clamp(2rem,3.6vw,3.1rem); }
+#accompagnement h3 { font-size:clamp(1.6rem,2.3vw,2.1rem); }
+#accompagnement h4 { font-size:1.42rem; }
+#accompagnement p, #accompagnement li { font-size:1.05rem; line-height:1.62; margin:.6em 0; }
+#accompagnement .center > p { max-width:57ch; margin-inline:auto; }
+#accompagnement .eyebrow { font-size:.82rem; letter-spacing:.13em; line-height:1.55; text-transform:uppercase; color:#795847; font-weight:600; margin:0 0 .8rem; }
+#accompagnement .subtitle, #accompagnement .emphasis, #accompagnement blockquote { font:italic clamp(1.35rem,2.6vw,1.85rem)/1.38 var(--cg),Georgia,serif !important; color:#644e43; }
+#accompagnement .emphasis { text-align:center; margin:1.65rem auto; max-width:48ch; }
+#accompagnement blockquote { border:0; padding:0; margin:1.1rem auto; max-width:39ch; }
+#accompagnement img { display:block; max-width:100%; height:auto; }
+#accompagnement .sep { width:10rem; margin:1.25rem auto 1.6rem; }
+#accompagnement .symbol { width:min(100%,16rem); height:7.5rem; object-fit:contain; margin:0 auto 1.25rem; }
+#accompagnement .wheel { width:min(100%,22rem); margin:0 auto 1.25rem; }
+#accompagnement .star { width:1.35rem; margin:0 auto .8rem; }
+#accompagnement .card { min-width:0; padding:clamp(1.4rem,3.7vw,3rem); border-radius:.85rem; }
+#accompagnement .rose { background:#f1e2da; }
+#accompagnement .sage { background:#e3e9df; }
+#accompagnement .gold { background:#f2ebdb; }
+#accompagnement .ivory { background:#faf7f1; }
+#accompagnement .mist { background:#e1e9e4; }
+#accompagnement .clay { background:#efddd0; }
+#accompagnement .mauve { background:#e8dfe9; }
+#accompagnement .deep { background:radial-gradient(ellipse at 50% 0,#385c4e,#203f36 72%); color:#faf7f1; }
+#accompagnement .deep .subtitle { color:#ecd7bf; font-size:1.25rem !important; }
+#accompagnement .approachgrid, #accompagnement .offersgrid { display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(1.25rem,2.5vw,1.75rem); align-items:start; }
+#accompagnement .approachgrid { margin-top:1.5rem; }
+#accompagnement .foldbody { text-align:left; margin:1.65rem auto 0; max-width:65ch; }
+#accompagnement .foldbody > h3 { margin-top:2rem; }
+#accompagnement .foldbody > h3:first-child { margin-top:0; }
+#accompagnement details { padding:0; border:0; background:transparent; box-shadow:none; margin:1.4rem 0 0; }
+#accompagnement summary, #accompagnement .button { display:inline-flex; align-items:center; justify-content:center; gap:.65rem; min-height:2.8rem; max-width:100%; padding:.7rem 1.15rem; border:1px solid #486759; border-radius:2rem; background:transparent; color:#203f36; cursor:pointer; list-style:none; text-decoration:none; font:600 1rem/1.4 var(--texte-lecture,Arial),sans-serif !important; }
+#accompagnement summary::-webkit-details-marker { display:none; }
+#accompagnement summary::after { content:none; }
+#accompagnement .toggle::before { content:'+'; font-size:1.2rem; line-height:1; }
+#accompagnement details[open] > summary .toggle::before { content:'−'; }
+#accompagnement .deep .button { color:#203f36; background:#faf7f1; margin:.9rem auto .4rem; }
+#accompagnement .inline, #accompagnement .v9-retour { display:inline-block; padding:.4rem .12rem; color:#294f40; text-decoration:underline; text-underline-offset:.22em; }
+#accompagnement .v9-retour { display:block; width:fit-content; margin:0 auto clamp(1.75rem,3vw,2.5rem) 0; font-size:.95rem; }
+#accompagnement :is(a,summary):focus-visible, #accompagnement-intro button:focus-visible { outline:3px solid #855836; outline-offset:4px; }
+#accompagnement [tabindex="-1"], #engagements-nova, #accompagnement summary { scroll-margin-top:9rem; }
+#accompagnement .definition > section { padding:.85rem 0; border-bottom:1px solid #bcae9d; }
+#accompagnement .definition > section:last-child { border:0; }
+#accompagnement .definition h4 { margin-bottom:.25rem; }
+#accompagnement .definition p { margin:0; }
+#accompagnement .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap:.75rem; }
+#accompagnement .tiles > section { border:0; border-radius:.5rem; padding:1rem; background:#faf7f1; }
+#accompagnement .tiles a { color:inherit; font:inherit !important; text-underline-offset:.18em; }
+#accompagnement .direction { display:flex; gap:clamp(.8rem,2vw,1.5rem); align-items:center; padding:1.1rem; margin:1rem 0; }
+#accompagnement .direction-art { width:clamp(4.3rem,11vw,7.5rem); flex:none; }
+#accompagnement .direction h3, #accompagnement .direction p { margin:.2rem 0; }
+#accompagnement .direction .subtitle { font-size:1.25rem !important; }
+#accompagnement .foldbody > .card { margin:1.25rem 0; }
+#accompagnement .example { padding:clamp(1.25rem,3vw,2rem); }
+#accompagnement .story .foldbody h3 { border-top:1px solid #c8ad9a; padding-top:1.5rem; }
+#accompagnement .timeline { padding-left:1.45rem; }
+#accompagnement .timeline li { padding-left:.4rem; margin-bottom:1.5rem; }
+#accompagnement hr { height:1px; border:0; background:#c4b7a4; margin:1.35rem 0; }
+#accompagnement #v9-modalites > .card { max-width:52rem; margin:auto; }
+@media(min-width:900px) {
+  #accompagnement .approachgrid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #accompagnement .offersgrid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  #accompagnement .offer { padding:clamp(1.35rem,2.2vw,2rem); }
+  #accompagnement .offer > h2 { font-size:clamp(1.9rem,2.55vw,2.55rem); }
+  #accompagnement :is(.approachgrid,.offersgrid):has(details[open]) { grid-template-columns:minmax(0,1fr); }
+}
+@media(max-width:600px) {
+  #accompagnement-intro .living-links { grid-template-columns:1fr; max-width:21rem; }
+  #accompagnement .card { padding:1.4rem 1.12rem; }
+  #accompagnement .direction { padding:.95rem .7rem; }
+  #accompagnement .direction-art { width:4.2rem; }
+}

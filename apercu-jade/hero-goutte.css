@@ -1,0 +1,168 @@
+#hero.hero {
+  --hero-brun: #241c17;
+  --hero-ivoire: #fff8ee;
+  --hero-cuivre: #efd1ac;
+  isolation: isolate;
+  align-items: end;
+  min-height: max(580px, calc(100svh - 76px));
+  padding: 0;
+  background: var(--hero-brun);
+  color: var(--hero-ivoire);
+}
+#hero.hero.active { display: grid; }
+#hero.hero::before, #hero.hero::after { content: none; }
+.hero-film {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background-color: var(--hero-brun);
+}
+.hero-film-media {
+  position: absolute;
+  inset: 0;
+  opacity: .68;
+}
+.hero-film-media > :is(img, video) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.hero-film video, .hero-film .hero-film-end { opacity: 0; }
+.hero-film[data-mode="ended"] .hero-film-end { opacity: 1; }
+.hero-film[data-visible="true"]:not([data-mode="ended"]) video { opacity: 1; }
+.hero-film::before, .hero-film::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hero-film::before {
+  z-index: 1;
+  background:
+    radial-gradient(78% 78% at 50% 46%, transparent 42%, rgba(0,0,0,.42) 100%),
+    radial-gradient(42% 46% at 50% 46%, rgba(36,28,23,.28), rgba(36,28,23,.12) 58%, rgba(36,28,23,.6) 100%),
+    linear-gradient(to bottom, rgba(36,28,23,.3), rgba(36,28,23,.04) 42%, rgba(36,28,23,.86));
+}
+.hero-film::after {
+  z-index: 2;
+  opacity: .24;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.hero-mark {
+  position: absolute;
+  top: clamp(16px, 3vw, 42px);
+  left: clamp(20px, 5.5vw, 98px);
+  width: clamp(106px, 13vw, 162px);
+  height: auto;
+  filter: drop-shadow(0 3px 14px #20150fcc);
+}
+.hero-message {
+  width: min(100%, 1440px);
+  padding: 155px clamp(24px, 7vw, 118px) clamp(88px, 12svh, 145px);
+}
+#hero h1.hero-question {
+  max-width: 13ch;
+  margin: 0;
+  color: var(--hero-ivoire);
+  font: 500 clamp(43px, 6.1vw, 96px)/.99 "Cormorant Garamond", Georgia, serif;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  text-shadow: 0 3px 20px #211610;
+}
+#hero .hero-answer {
+  max-width: none;
+  margin: .85rem 0 0;
+  color: var(--hero-cuivre);
+  font: 500 clamp(1.05rem, 2.2vw, 1.65rem)/1.44 Mulish, Arial, sans-serif;
+  text-shadow: 0 2px 10px #211610;
+}
+.hero-signature {
+  display: block;
+  width: clamp(92px, 12vw, 155px);
+  height: auto;
+  margin-top: 20px;
+  filter: brightness(0) saturate(100%) invert(83%) sepia(24%) saturate(533%) hue-rotate(339deg) drop-shadow(0 2px 6px #211610);
+}
+.hero-film-controls {
+  position: absolute;
+  right: clamp(18px, 5.5vw, 98px);
+  bottom: clamp(18px, 3vw, 42px);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hero-film-controls button {
+  min-height: 44px;
+  padding: 8px 14px;
+  color: var(--hero-ivoire);
+  background: #30211bed;
+  border: 1px solid #cfa983b8;
+  border-radius: 99px;
+  font: 650 .875rem Mulish, Arial, sans-serif;
+}
+.hero-film-controls button:hover { background: #533c2d; }
+.hero-film-controls button:focus-visible { outline: 2px solid var(--hero-cuivre); outline-offset: 3px; }
+
+@media (max-width: 680px) and (orientation: portrait) {
+  #hero.hero { min-height: max(580px, calc(100svh - 98px)); }
+  .hero-film {
+    bottom: 26%;
+    mask-image: linear-gradient(#000 94%, transparent);
+  }
+  .hero-mark { top: 16px; left: 50%; width: 112px; transform: translateX(-50%); }
+  .hero-message { padding: 130px 19px 84px; text-align: center; }
+  #hero h1.hero-question { max-width: 15ch; margin-inline: auto; font-size: clamp(36px, 10.1vw, 56px); }
+  #hero .hero-answer { margin-inline: auto; }
+  .hero-signature { width: 105px; margin: 14px auto 0; }
+  .hero-film-controls { inset-inline: 8px; bottom: 17px; }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  #hero.hero { min-height: 426px; }
+  .hero-mark { width: 100px; }
+  .hero-message { padding-top: 100px; padding-bottom: 65px; }
+  #hero h1.hero-question { font-size: clamp(40px, 6.1vw, 68px); }
+  .hero-signature { width: 94px; margin-top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #hero.hero { animation: none; }
+}
+
+#hero.hero {
+  --mark:clamp(82px,12svh,118px);
+  --reserve:calc(var(--mark)*.775 + 24px);
+  justify-items:center;
+}
+#hero .hero-mark {top:12px;left:50%;transform:translateX(-50%);width:var(--mark)}
+#hero .hero-film {top:var(--reserve);mask-image:linear-gradient(transparent,#000 5%,#000 85%,transparent)}
+#hero .hero-film-media > :is(img,video) {object-position:center top}
+#hero .hero-message {text-align:center; padding:0 12px max(112px,17svh)}
+#hero h1.hero-question {margin:auto;max-width:none;font-size:clamp(39px,6.1vw,88px)}
+#hero .hero-answer {margin:10px auto 0;font:italic 500 clamp(23px,3.4vw,48px)/1.12 "Cormorant Garamond",Georgia,serif;text-wrap:balance}
+#hero .hero-film-controls {inset-inline:8px;bottom:clamp(18px,4svh,48px)}
+@media(max-width:680px) and (orientation:portrait){
+ #hero .hero-film {bottom:23%}
+ #hero .hero-message {padding-bottom:max(104px,16svh)}
+ #hero h1.hero-question {font-size:clamp(38px,11vw,56px)}
+ #hero .hero-answer {font-size:clamp(20px,5.8vw,32px)}
+}
+@media(max-height:560px) and (orientation:landscape){
+ #hero .hero-message {padding-bottom:80px}
+ #hero .hero-film-controls {bottom:12px}
+}
+@media(min-aspect-ratio: 6/5) {
+ #hero .hero-message {text-align:left;padding:0 0 max(95px,22svh) 5vw;max-width:none}
+ #hero h1.hero-question {margin:0;font-size:clamp(34px,5.6vw,90px)}
+ #hero .hero-answer {margin:10px 0 0;max-width:35vw;font-size:clamp(21px,2.85vw,48px)}
+ #hero .hero-film-controls {left:auto;right:5vw}
+ #hero .hero-film-media > :is(img,video) {object-position:center 50%}
+}
+@media(max-aspect-ratio: 6/5) {
+ #hero .hero-film {bottom:26%}
+ #hero .hero-message {padding-bottom:max(112px,19svh)}
+}

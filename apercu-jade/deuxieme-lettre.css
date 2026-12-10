@@ -1,0 +1,60 @@
+#email2.avec-regard {
+  color:#203f36;
+  background:#f1eee7;
+  padding:clamp(.7rem,3vw,2.65rem) 0 3rem;
+}
+#email2 > [hidden] { display:none!important; }
+#deuxieme-lettre-jade {
+  --papier:#faf7f1;
+  --encre:#203f36;
+  --cuivre:#916145;
+  --gouttiere:clamp(1.5rem,7vw,5rem);
+  --serif-lettre:var(--cg,'Cormorant Garamond',Georgia,serif);
+  max-width:48rem;
+  margin:auto;
+  color:var(--encre);
+  font:400 1.05rem/1.7 var(--texte-lecture,'Avenir Next',Arial,sans-serif);
+}
+#deuxieme-lettre-jade :is(h1,h2,p) { margin:0; color:inherit; }
+#deuxieme-lettre-jade :is(h1,h2) { font:500 clamp(2.25rem,4.3vw,3.5rem)/1.06 var(--serif-lettre); text-wrap:balance; }
+#deuxieme-lettre-jade p { font:inherit; text-align:inherit; }
+#deuxieme-lettre-jade p+p { margin-top:1.05em; }
+.dl-papier { background:var(--papier); }
+.dl-ouverture { padding:clamp(2.45rem,6vw,4.7rem) var(--gouttiere) 0; text-align:center; background:radial-gradient(ellipse at 50% 35%,var(--lueur,#f7eae1),transparent 51%); }
+.dl-marque { display:block; font:600 1rem/1.3 var(--serif-lettre); letter-spacing:.27em; }
+.dl-symbole { display:block; margin:1.1rem auto 1.4rem; width:clamp(7.35rem,24vw,10rem); height:auto; mix-blend-mode:multiply; mask-image:radial-gradient(ellipse at center,#000 48%,transparent 77%); }
+#deuxieme-lettre-jade .dl-surtitre { font:600 .83rem/1.55 var(--texte-lecture,sans-serif); letter-spacing:.18em; text-transform:uppercase; color:var(--cuivre); }
+#deuxieme-lettre-jade .dl-ouverture h1 { font-size:clamp(2.9rem,6.9vw,4.55rem); margin:.8rem auto; max-width:15ch; }
+#deuxieme-lettre-jade .dl-direction { font:italic 1.35rem/1.46 var(--serif-lettre); }
+.dl-colonne { padding-inline:var(--gouttiere); }
+.dl-mots { padding-block:1.75rem clamp(2.6rem,5vw,3.65rem); }
+#dl-bonjour { font-style:italic!important; }
+#deuxieme-lettre-jade .dl-essai { font:400 clamp(1.39rem,2.35vw,1.58rem)/1.5 var(--serif-lettre); text-align:left; }
+#deuxieme-lettre-jade .dl-incipit { font-size:clamp(1.86rem,3.8vw,2.6rem); line-height:1.19; }
+.dl-sauge { margin:clamp(2.1rem,5vw,3.3rem) 0; padding:clamp(2.1rem,5vw,3.3rem) var(--gouttiere); text-align:center; background:linear-gradient(115deg,#e7ece3,#dfe7dc); }
+#deuxieme-lettre-jade .dl-sauge p { font:italic clamp(1.8rem,3.8vw,2.55rem)/1.22 var(--serif-lettre); text-wrap:balance; }
+.dl-trait { display:block; width:2rem; margin:0 auto 1.2rem; border-top:1px solid #b78160; }
+.dl-voiles { width:min(100%,28rem); height:auto; max-height:6.5rem; object-fit:contain; display:block; margin:2.3rem auto 1rem; }
+#deuxieme-lettre-jade .dl-oracle { font:italic clamp(2.25rem,4.5vw,3.2rem)/1.14 var(--serif-lettre); text-align:center; text-wrap:balance; margin:0 auto 1.9rem; }
+#deuxieme-lettre-jade .dl-finale { text-align:center; font:italic clamp(1.65rem,3vw,2rem)/1.3 var(--serif-lettre); margin:1.8em auto 0; padding-bottom:2.6rem; text-wrap:balance; }
+.dl-question { color:#faf7f1; text-align:center; padding:clamp(2.5rem,6vw,4rem) var(--gouttiere) 1.7rem; background:radial-gradient(ellipse at 50% 12%,#365448,#203f36 66%); }
+.dl-etoile { display:grid; place-items:center; width:3.7rem; height:3.7rem; margin:0 auto .4rem; color:#e7c29b; font-size:1.55rem; background:radial-gradient(ellipse,#cfab7a38,transparent 67%); }
+#deuxieme-lettre-jade .dl-question p { font:italic 1.65rem/1.2 var(--serif-lettre); }
+#deuxieme-lettre-jade .dl-question h2 { font-size:clamp(1.95rem,3.7vw,2.85rem); line-height:1.2; margin:1rem 0 1.6rem; }
+.dl-signature { padding-block:clamp(2.6rem,6vw,4rem) 1.6rem; }
+.dl-signature img { width:6.5rem; height:auto; margin:1.45rem 0 .4rem; display:block; }
+.dl-carnet,.dl-rencontre { text-align:center; padding:clamp(2.75rem,6vw,4rem) var(--gouttiere); }
+.dl-carnet { background:linear-gradient(125deg,#e9ede3,#dce5d9); margin-top:clamp(2.4rem,5vw,3.3rem); }
+.dl-carnet img { display:block; width:min(90%,20.5rem); height:auto; margin:2rem auto 2.25rem; box-shadow:0 .65rem 1.45rem #223e3624; }
+#deuxieme-lettre-jade :is(.dl-carnet,.dl-rencontre) h2 { margin:.65rem 0 1.2rem; }
+.dl-rencontre { background:#f1e2da; margin-top:2rem; }
+.dl-bouton { display:inline-flex; align-items:center; justify-content:center; text-align:center; min-height:46px; padding:.65rem 1.3rem; margin-top:1.5rem; font:inherit; border-radius:3rem; border:1px solid var(--encre); text-decoration:none; }
+.dl-carnet .dl-bouton { color:#faf7f1; background:var(--encre); }
+.dl-rencontre .dl-bouton { color:var(--encre); background:transparent; }
+.dl-nav { text-align:center; padding:2.4rem 1rem 0; }
+.dl-nav a { display:inline-block; margin:.35rem .6rem 0; color:inherit; padding:.6rem 0; text-underline-offset:.25em; }
+#deuxieme-lettre-jade a:focus-visible { outline:2px solid #946244; outline-offset:4px; }
+
+#deuxieme-lettre-jade :is(.dl-essai p,.dl-direction,.dl-question p) { font-family:var(--serif-lettre)!important; }
+
+#deuxieme-lettre-jade .dl-intertitre { font-size:clamp(1.65rem,3vw,2.15rem); margin-bottom:1.3rem; }

@@ -1,0 +1,142 @@
+#accueil.welcome { overflow: clip; }
+/* Les trois images restent des articles successifs dans l’ordre de lecture. */
+#pratiques.appuis-verticaux {
+  background: #37372b; color: #fff6e9; margin: 0; padding: 0;
+  position: relative; scroll-margin-top: 6rem;
+}
+#pratiques .appuis-entete {
+  padding: clamp(2.1rem, 4.5vw, 4.3rem) 1.5rem clamp(2rem,4vw,3.8rem);
+  background: radial-gradient(ellipse at 50% 4%, #5b4b3b 0%, transparent 76%), #37372b;
+  text-align: center;
+}
+#pratiques .appuis-entete::before {
+  content: ""; display: block; width: 4.2rem; height: 2.3rem; margin: 0 auto .8rem;
+  background: url('assets/biographie-v15/etoile.svg') center / contain no-repeat;
+}
+html.nova-type #pratiques .appuis-entete h2 {
+  margin: 0 auto; max-width: 22ch; text-align: center; color: #f7ecdb;
+  font: 400 clamp(2.35rem, 4.7vw, 4.35rem)/1.04 var(--cg);
+  letter-spacing: -.025em; text-wrap: balance;
+}
+.appuis-chemin, .appuis-scene { position: relative; }
+.appuis-scene { isolation: isolate; }
+.appui-plan {
+  isolation: isolate; position: relative; display: grid; align-items: center;
+  overflow: hidden; min-height: clamp(29rem, 76svh, 47rem);
+  background: #37372b;
+}
+.appui-photo { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.appui-plan[data-plan="1"] { background: #444134; }
+.appui-plan[data-plan="1"] .appui-photo { left: auto; width: 80%; object-position: 55% 78%; filter: saturate(.78) contrast(.94); mask-image: linear-gradient(90deg, transparent, #000 30%); }
+.appui-plan[data-plan="2"] .appui-photo { filter: sepia(.32) saturate(.82); object-position: center 54%; }
+.appui-plan::before, .appui-plan::after { content: ''; position: absolute; pointer-events: none; }
+.appui-plan::before {
+  z-index: -2; inset: 0;
+  background: linear-gradient(90deg, #26281ff0, #3c3327ac 34%, transparent 76%),
+    linear-gradient(0deg,#29251c90,transparent 58%);
+}
+.appui-plan[data-plan="1"]::before {
+  background: linear-gradient(180deg, #37372b 0%, #37372b00 18%),
+    radial-gradient(ellipse at 70% 56%, #f1d8a619, transparent 56%),
+    linear-gradient(90deg,#302e24e0,#403d2dcc 31%,#53523b24 63%,#53513a26);
+}
+.appui-plan::after {
+  right: -2%; bottom: -7%; width: clamp(7rem,21vw,21rem); aspect-ratio: 280/340;
+  background: url('assets/appuis-lumiere/trace.svg') center / contain no-repeat; opacity: .17;
+}
+.appui-texte {
+  padding: clamp(2rem,7vw,7.5rem) max(7vw, calc((100% - 77rem)/2));
+  align-self: center; text-align: left;
+}
+.appui-numero {
+  display: inline-flex; gap: .85rem; align-items: center;
+  font: 500 .9rem/1.3 var(--mu); letter-spacing: .14em; color: #f1d2b1;
+}
+.appui-numero::after { content: ''; width: 4.25rem; height: 1px; background: linear-gradient(90deg,#f1d2b1a8, transparent); }
+html.nova-type #pratiques .appui-texte h3 {
+  color: #fff6e9; margin: .55rem 0 1rem; text-align: left;
+  font: 400 clamp(3.35rem, 8.7vw, 8.4rem)/.98 var(--cg); letter-spacing: -.035em;
+}
+html.nova-type #pratiques .appui-texte p {
+  max-width: 34ch; color: #fff6e9; margin: 0; text-align: left;
+  font: 450 clamp(1.05rem,1.65vw,1.4rem)/1.58 var(--mu) !important;
+  text-shadow: 0 1px 5px #27241a;
+}
+.appuis-chemin:not(.with-motion) .appui-plan + .appui-plan {
+  margin-top: -1.75rem;
+  mask-image: linear-gradient(180deg, transparent, #000 1.75rem);
+}
+@media (prefers-reduced-motion:no-preference) and (min-height:520px) {
+  .appuis-chemin.with-motion { height: 245svh; }
+  .with-motion .appuis-scene {
+    position: sticky; top: var(--appuis-top,5rem);
+    height: min(54rem, calc(100svh - var(--appuis-top,5rem))); overflow: hidden;
+  }
+  .with-motion .appui-plan { position: absolute; inset: 0; min-height: 0; opacity: var(--photo, 0); pointer-events: none; }
+  .with-motion .appui-plan:first-child { opacity: 1; }
+  .with-motion .appui-texte { opacity: var(--texte, 1); }
+}
+@media (max-width:700px) {
+  .appuis-chemin { --appuis-top: 6.7rem; }
+  .appui-texte { align-self: end; padding: 2rem 7vw clamp(2rem,6svh,4rem); }
+  .appui-plan::before { background: linear-gradient(0deg,#24251ef7 1%,#312c23d6 26%,#3b342756 59%,#24251e0f 82%); }
+  .appui-plan[data-plan="1"] .appui-photo {
+    width: 100%; height: 76%; object-position: 57% 77%;
+    mask-image: linear-gradient(#000 75%,transparent 100%);
+  }
+  .appui-plan[data-plan="1"]::before {
+    background: linear-gradient(180deg,#37372b 0%,transparent 10%),
+      radial-gradient(ellipse at 72% 44%, #f1d8a616, transparent 55%),
+      linear-gradient(0deg,#35352a 4%,#39382bd9 22%,#55513a26 52%,#55513a22);
+  }
+}
+@media print {
+  .appuis-chemin.with-motion, .with-motion .appuis-scene { height: auto; position: static; }
+  .with-motion .appui-plan { opacity: 1; position: relative; min-height: 18rem; break-inside: avoid; }
+  .with-motion .appui-texte { opacity: 1; }
+}
+
+/* L’image de feuille accompagne les deux invitations. */
+#accueil #accompagnement-intro {
+  position: relative; isolation: isolate;
+  background: linear-gradient(115deg,#eee5da,#f6efe5 55%,#e0e5d9);
+}
+#accueil #accompagnement-intro::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: 0 0 0 auto; width: min(45%, 40rem);
+  background: url('assets/appuis-lumiere/conscience.jpg') 57% 47% / cover;
+  mask-image: linear-gradient(90deg, transparent, #000 88%); opacity: .19;
+}
+#accueil #apropos.about-home { isolation: isolate; }
+#accueil #apropos.about-home::before {
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background: url('assets/biographie-v15/Voiles_biographie.svg') center / 100% 100% no-repeat;
+  opacity: .58;
+}
+
+/* Proportions de l’essai Souffle et lumière, palette actuelle. */
+#accueil #accompagnement-intro .living-links {
+  display:flex; flex-wrap:wrap; justify-content:center; align-items:center;
+  gap:.75rem 1rem; max-width:none;
+}
+#accueil #accompagnement-intro .living-links button.btn {
+  width:auto; max-width:100%; min-height:44px; margin:0;
+  padding:.62rem 1.42rem; font:550 1rem/1.35 var(--mu);
+}
+@media (max-width: 700px) {
+  #accueil #accompagnement-intro .living-links { flex-direction:column; }
+}
+@media (max-width: 360px) {
+  #accueil #accompagnement-intro .living-links button.btn { padding-inline:.8rem; font-size:.94rem; }
+}
+/* Accueil uniquement. La biographie complète conserve son propre rythme. */
+@media(max-width:600px) {
+  #accueil #apropos.about-home {padding-block:clamp(3rem,14vw,4rem);}
+  #accueil #apropos .bio-teaser {row-gap:1.45rem;}
+  #accueil #apropos blockquote {margin-block: .9rem 1.4rem;}
+  #accueil #apropos .about-copy p {margin-bottom:0;}
+}
+/* Le Reel d’Occitanie est au format paysage. Seul l’aperçu est recadré. */
+#instagram .instagram-media iframe[src*="CV5aWjzDjec"] {
+  width: 248%; left: -74%; top: calc(-55px - 6%); height: calc(145% + 180px);
+}

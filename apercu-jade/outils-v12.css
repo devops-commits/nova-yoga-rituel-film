@@ -1,0 +1,38 @@
+/* The light, text and links are visible as soon as the screen opens. */
+:is(#cours,#accompagnement,#entreprise).screen { animation:none; }
+#outils-pratique .outils-ornement {
+  display:flex; justify-content:center; align-items:center; gap:.55rem; margin:1.4rem auto;
+  color:#ad7755; font:.8rem/1 Georgia,serif; letter-spacing:.12em;
+}
+#outils-pratique .outils-ornement::before, #outils-pratique .outils-ornement::after {
+  content:""; width:2.4rem; height:1px; background:#cab19b;
+}
+#outils-pratique .outils-traditions {
+  margin:1.7rem 0; padding:clamp(1.1rem,3vw,2.1rem); background:#faf5ed; border-radius:.7rem;
+}
+#outils-pratique .outils-symbole { display:block; width:min(100%,20rem); height:auto; margin:0 auto .85rem; }
+#outils-pratique .outils-traditions .eyebrow { text-align:center; margin:.6rem auto; font-size:.82rem !important; letter-spacing:.13em !important; }
+#outils-pratique h5 { text-align:center; color:#203f36; font:500 clamp(1.9rem,3.5vw,2.6rem)/1.18 var(--cg),Georgia,serif; margin:.3rem auto 1.25rem; text-wrap:balance; }
+#outils-pratique dl { margin:1rem 0; }
+#outils-pratique dl > div { position:relative; padding:1.05rem 0 1.05rem 1.4rem; }
+#outils-pratique dl > div + div { border-top:1px solid #dfd2c6; }
+#outils-pratique dt { font:italic 500 1.5rem/1.25 var(--cg),Georgia,serif; color:#203f36; }
+#outils-pratique dt::before { content:""; position:absolute; left:0; top:1.58rem; width:.64rem; height:.64rem; background:#b78160; clip-path:polygon(50% 0,62% 37%,100% 50%,63% 62%,50% 100%,38% 63%,0 50%,37% 38%); }
+#outils-pratique dd { margin:.3rem 0 0; line-height:1.55; }
+#outils-pratique .outils-citation, #outils-pratique .outils-fin { text-align:center; text-wrap:balance; color:#6e5347; font:italic 500 clamp(1.35rem,2.3vw,1.65rem)/1.38 var(--cg),Georgia,serif !important; margin:1rem auto .35rem; }
+#outils-pratique .outils-etoile { display:block; width:min(75%,15rem); margin:1.7rem auto .2rem; }
+#outils-pratique .outils-fin { color:#203f36; margin:.25rem auto .6rem; }
+@media(max-width:580px) {
+  #accompagnement #outils-pratique { margin-inline:-.5rem; padding-inline:1rem; }
+  #outils-pratique .outils-traditions { padding-inline:.95rem; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  [data-nv-drawing][data-trace-state="waiting"] [data-nv-trace],
+  [data-nv-drawing][data-trace-state="drawing"] [data-nv-trace] { stroke-dasharray:1 1; stroke-dashoffset:1; }
+}
+/* At rest, use the approved original bitmap directly. */
+[data-nv-drawing] .trace-couches { display:none; }
+@media (prefers-reduced-motion:no-preference) {
+  [data-nv-drawing]:is([data-trace-state="waiting"],[data-trace-state="drawing"]) .trace-couches { display:inline; }
+  [data-nv-drawing]:is([data-trace-state="waiting"],[data-trace-state="drawing"]) .trace-original { display:none; }
+}

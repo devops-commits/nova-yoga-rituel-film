@@ -1,0 +1,18 @@
+/* Même hauteur qu’avant pour garder le texte à sa position validée. */
+#hero .hero-message {padding-top:clamp(16.5px,1.725vw,24px)}
+@media(max-width:680px){#hero .hero-message{padding-top:16.5px}}
+#hero .hero-film-controls {inset:auto max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) auto}
+#hero #hero-movement {background:none;border:none;padding:7px;width:48px;height:48px;color:#f5d6b3;outline-offset:0}
+#hero #hero-movement svg {display:block;filter:drop-shadow(0 1px 3px #241c17)}
+#hero #hero-movement circle {fill:#241c173d}
+#hero #hero-movement:hover circle {fill:#241c1780}
+#hero #hero-movement[data-running="true"] .ny-reprise,
+#hero #hero-movement:not([data-running="true"]) .ny-pause {display:none}
+#hero .hero-film video {transition:opacity .42s ease-in-out}
+#hero .hero-film[data-visible=true] video {opacity:var(--blend,1)}
+@media(prefers-reduced-motion:reduce){#hero .hero-film video{transition:none}}
+/* Le fondu de fin suit directement l’horloge du film. */
+#hero .hero-film[data-visible=true] video[data-fading=true]{transition:none}
+@media(min-aspect-ratio: 16/10){
+ #hero .hero-film-media > img {object-position:center 21%}
+}

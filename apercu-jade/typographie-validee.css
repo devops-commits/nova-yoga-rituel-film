@@ -1,0 +1,54 @@
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorantgaramond-italic.ttf);font-style:italic;font-weight:300 700;font-display:swap}
+@font-face{font-family:Mulish;src:url(fonts/mulish.ttf);font-weight:200 1000;font-display:swap}
+@font-face{font-family:Mulish;src:url(fonts/mulish-italic.ttf);font-style:italic;font-weight:200 1000;font-display:swap}
+html.nova-type {--cg:"Cormorant Garamond",Georgia,serif;--mu:Mulish,Arial,sans-serif}
+.nova-type :is(main,.screen,footer) :is(p,li,dd,dt,figcaption,label,textarea,input,select,.script,.practice-tag-copy,.accordion-teaser),.nova-type .screen{font-family:var(--mu)!important}
+.nova-type .screen :is(p,li,.practice-tag-copy,.accordion-teaser){font-weight:400;line-height:1.62}
+.nova-type :is(button:not(.brand),a,.eyebrow,.kicker,.letter-label,.main-nav,.back,.btn,.door-cta,.accordion-action,.letter-action,.screen small){font-family:var(--mu)!important}
+.nova-type :is(button:not(.brand),a,.main-nav button,.letter-label,.door-cta,.back,.btn,.eyebrow,.accordion-action){font-weight:600}
+.nova-type .screen :is(h1,h2,h3,h4,summary,.accordion-title,.fragment-quote,.opening,.question,.breath,.practice-tag-title,blockquote){font-family:var(--cg)!important;font-weight:500;letter-spacing:-.014em;text-wrap:pretty}
+.nova-type .screen :is(.fragment-quote,blockquote){font-weight:400}
+.nova-type .screen :is(.accordion-teaser,.accordion-action){font-family:var(--mu)!important}
+.nova-type #hero h1.lake-heading{font-family:var(--cg)!important;font-weight:500}
+.nova-type #hero h1.lake-heading{letter-spacing:-.025em;text-wrap:balance}
+@media(max-width:600px){
+.nova-type .screen :is(.source-copy,.bio-copy,.foundation,.offer-card,.reading,.script,.practice-step,.carnet-chapter) p,.nova-type .practice-tag-copy{font-size:max(1rem,1em);line-height:1.6}
+.nova-type .screen :is(h1,h2,h3,summary,.accordion-title){overflow-wrap:normal;hyphens:manual}
+}
+
+/* Dans le carnet, distinguer le geste de lecture du titre du chapitre. */
+.nova-type .screen :is(.carnet-written,.carnet-practice-full) > summary{font-family:var(--mu)!important;font-weight:600;font-size:1rem;line-height:1.5;letter-spacing:normal}
+.nova-type #carnet .carnet-written-copy p{font-size:1.0625rem;line-height:1.7}
+.nova-type .screen .practice-tag-link{font-family:var(--mu)!important;font-weight:600}
+
+/* Textes courants de Nova Yoga. Les Carnets gardent leur composition actuelle. */
+html.nova-type { --texte-lecture: "Avenir Next", Mulish, sans-serif; }
+html.nova-type body .screen:where(:not(#carnet)) :is(p, li, dd, .practice-tag-copy, .accordion-teaser):not(:where(.lead,.breath,.opening,.question,.email-route-opening,.final-word,.practice-signature,.bio-suite,.meet-lead,.fragment-quote,.invitation,.instagram-modal-title,.letter-label,#email1-support-title,.eyebrow,.kicker,.carnet-status,.door-cta,.carnet-download-note,.form-note,.note,nav *,blockquote *,h1 *,h2 *,h3 *,h4 *,.btn *,.letter-action *,.back *,.door-cta *,.practice-tag-link *)) {
+  font-family: var(--texte-lecture) !important;
+  font-size: clamp(1rem, .96rem + .17vw, 1.09rem) !important;
+  line-height: 1.65 !important;
+  letter-spacing: normal !important;
+  text-align: left;
+}
+/* Keep deliberate emphasis, headings, and quotations in their original roles. */
+html.nova-type body .screen:where(:not(#carnet)) :is(p, li, dd, .practice-tag-copy, .accordion-teaser):not(:where(.lead,.breath,.opening,.question,.email-route-opening,.final-word,.practice-signature,.bio-suite,.meet-lead,.fragment-quote,.invitation,.instagram-modal-title,.letter-label,#email1-support-title,.eyebrow,.kicker,.carnet-status,.door-cta,.carnet-download-note,.form-note,.note,nav *,blockquote *,h1 *,h2 *,h3 *,h4 *,.btn *,.letter-action *,.back *,.door-cta *,.practice-tag-link *)):not(.accordion-teaser) { font-weight:400; }
+html.nova-type body .screen:where(:not(#carnet)) :where(.script,.source-copy,.bio-copy,.mail-body,.testimonial-copy,.carnet-written-copy,.carnet-chapter,.practice-step,.practice-keep,.welcome-copy,.reading,.form-intro) p + p:not(:where(.lead,.breath,.opening,.question,.email-route-opening,.final-word,.practice-signature,.bio-suite,.meet-lead,.fragment-quote,.invitation,.instagram-modal-title,.letter-label,#email1-support-title,.eyebrow,.kicker,.carnet-status,.door-cta,.carnet-download-note,.form-note,.note,nav *,blockquote *,h1 *,h2 *,h3 *,h4 *,.btn *,.letter-action *,.back *,.door-cta *,.practice-tag-link *)) {
+  margin-block-start:1.35em !important;
+}
+/* Only surfaces with a known pale background receive this colour. Dark sections
+   (e.g. route tools, tinted image panels) retain their existing light ink. */
+html.nova-type body .screen:where(:not(#carnet)) :is(.welcome-copy,.accompaniment-intro,.source-copy,.bio-copy,.testimonial-copy,.experience-paper,.mail-body,.carnet-written-copy,.carnet-chapter,.practice-step,.reader-shell,.doors-welcome-video,.offer-head,.offer-card,.letter-ground,.about-copy) :is(p, li, dd, .practice-tag-copy, .accordion-teaser):not(:where(.lead,.breath,.opening,.question,.email-route-opening,.final-word,.practice-signature,.bio-suite,.meet-lead,.fragment-quote,.invitation,.instagram-modal-title,.letter-label,#email1-support-title,.eyebrow,.kicker,.carnet-status,.door-cta,.carnet-download-note,.form-note,.note,nav *,blockquote *,h1 *,h2 *,h3 *,h4 *,.btn *,.letter-action *,.back *,.door-cta *,.practice-tag-link *)):not(:where(.route-tools *,.route-supports *,.practice-keep *,.source-vignette *)) {
+  color:#315449;
+}
+/* Secondary notes retain their own scale and editorial hierarchy. */
+html.nova-type body .screen:where(:not(#carnet)) :is(.note,.carnet-download-note,.form-note) { font-family: var(--texte-lecture) !important; }
+/* The homepage declares its inks by ID, so match these two pale surfaces explicitly. */
+html.nova-type #accueil .welcome-copy p:not(.breath):not(.invitation),
+html.nova-type #accueil .foundation p { color:#315449; }
+@media(min-width:850px){
+  html.nova-type .screen:where(:not(#carnet)) :is(.source-copy,.bio-copy,.script,.carnet-written-copy,.testimonial-copy) p:not(.lead) { max-inline-size:72ch; }
+}
+/* Give the all-caps direction its small-screen gutter too, keeping the existing
+   size and the whole word on one line. */
+@media(max-width:350px){html.nova-type #selected-direction{margin-inline:-20px;text-align:center}}

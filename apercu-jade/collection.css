@@ -1,0 +1,41 @@
+#carnet.is-edition > .pilot-book[hidden] { display:none }
+.collection-book { --wash:#dfe8db; --cover:#315548 }
+.collection-book[data-direction="deposer"] { --wash:#e7ebe8; --cover:#3e5858 }
+.collection-book[data-direction="elan"] { --wash:#f3e3d5; --cover:#6e4937 }
+.collection-book[data-direction="voir"] { --wash:#e5ebef; --cover:#374e5d }
+.collection-book[data-direction="ressentir"] { --wash:#e8e0e8; --cover:#5b465d }
+.collection-book[data-direction="traverser"] { --wash:#f0ded9; --cover:#6c4642 }
+.collection-book[data-direction="accueillir"] { --wash:#ebe8d8; --cover:#51583d }
+.collection-book .folio-cover {background:var(--cover)}
+.collection-book .folio-poem,.collection-book .folio-voice {background:var(--wash)}
+.collection-book .direction-mark {display:block; margin:0 0 .7rem; color:#dac593}
+.collection-book .folio-poem .direction-mark {color:var(--cover); margin:0 auto 1rem}
+.collection-book .collection-title {font-family:var(--serif); font-style:italic; font-size:clamp(1.35rem,3vw,2rem); line-height:1.2}
+.collection-book .folio-cover .folio-primary {background:#f7f1de;color:#2c4037;border-color:#ded0ad;position:relative;z-index:1}
+.collection-book .collection-fragment,.collection-book .folio-inner p {white-space:pre-line}
+.collection-book .collection-plate {margin:0;display:grid;place-items:center;background:var(--wash);padding:clamp(14px,4vw,40px)}
+.collection-book .collection-plate img {display:block;max-width:100%;width:auto;height:auto;max-height: min(70svh,620px);object-fit:contain}
+.collection-book .practice-accent {margin-top:1.75em}
+.collection-book .note-actions {display:flex;flex-wrap:wrap;gap:8px 18px}
+.collection-book #collection-note-info,.collection-book .trace-status {font-size:.93rem;margin-top:.8rem}
+.collection-book .folio-top,.collection-book .folio-nav {overflow-wrap:anywhere}
+.collection-book[data-layout="panorama"] .folio-cover {grid-template-columns:1fr}
+.collection-book[data-layout="panorama"] .folio-cover-pic {height:clamp(160px,30vw,310px);min-height:0}
+.collection-book[data-layout="panorama"] .folio-cover-paper {align-items:center;text-align:center}
+.collection-book[data-layout="panorama"] .folio-cover h2 br {display:none}
+.collection-book[data-layout="panorama"] .folio-cover h2 i::before {content:" "}
+@media(min-width:651px) {
+ .collection-book[data-layout="portrait"] .folio-practice {display:flow-root}
+ .collection-book[data-layout="portrait"] .collection-plate {float:right;width:37%;margin:2.8rem 2.6rem 1.6rem 1.8rem;padding:12px}
+ .collection-book[data-layout="fenetre"] .folio-cover {grid-template-columns:1.1fr .9fr}
+ .collection-book[data-layout="fenetre"] .folio-cover-pic {order:2}
+}
+@media(max-width:650px) {
+ .collection-book .folio-cover-paper {padding:30px 24px}
+ .collection-book .folio-cover .direction-mark {position:absolute;right:21px;top:18px;width:44px;height:29px}
+ .collection-book .folio-cover .folio-label {padding-right:46px}
+ .collection-book .collection-plate {padding:12px}
+ .collection-book .folio-inner {padding:30px 19px}
+}
+
+.collection-book .fragment-source {font-style:italic;font-size:.95rem;color:#536758}
