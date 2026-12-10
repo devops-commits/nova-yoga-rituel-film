@@ -1,0 +1,28 @@
+/* Accueil : mise en page de lecture sur les petits écrans uniquement. */
+@media (max-width: 700px) {
+  #accueil .practice-signature + .welcome-inner {padding-block: 1.75rem 2rem;}
+  #accueil .welcome-copy p {margin-block-end: 0;}
+  #accueil .welcome-copy .breath {margin-block: 1.35rem;line-height: 1.36;}
+  #accueil .welcome-copy > p:not(.breath) + p:not(.breath) {margin-block-start: 1.05em !important;}
+
+  #pratiques.foundations {padding: 2rem clamp(14px,4vw,24px) 2.25rem;}
+  #pratiques.foundations::before {height: .85rem;}
+  #pratiques .foundations-head {margin-block: 0 .875rem;}
+  #pratiques .foundations-head h2 {margin:0;font-size:clamp(1.85rem,7.7vw,2.125rem);line-height:1.13;}
+  #pratiques .foundation-grid {grid-template-columns: minmax(0,1fr);}
+  #pratiques .foundation {display:block;padding:.8rem .2rem;border-right:0;}
+  #pratiques .foundation:not(:last-child) {border-bottom:1px solid rgba(35,66,56,.18);}
+  #pratiques .foundation h3 {margin:0;font-size:clamp(1.42rem,5.8vw,1.6rem);line-height:1.13;}
+  #pratiques .foundation p {margin:.25rem 0 0;}
+
+  #pratiques .practice-library {grid-template-columns:minmax(0,1fr);margin-block-start:2rem;gap:1rem;}
+  #pratiques .practice-library > div:first-child {padding-inline:.35rem;}
+  #pratiques .practice-library h3 {margin:.45rem 0 .55rem;font-size:clamp(1.95rem,8.3vw,2.25rem);line-height:1.08;}
+  #pratiques .practice-library > div:first-child p {margin:0;}
+  #pratiques .practice-tags {grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;gap:.5rem;}
+  #pratiques .practice-tag {min-height:44px;height:auto;min-width:0;padding:.72rem 1.05rem .75rem;border-radius:5px;}
+  #pratiques .practice-tag-title {line-height:1.15;}
+  #pratiques .practice-tag-copy {margin-top:.23rem;line-height:1.45 !important;}
+  #pratiques .practice-tag-link {margin-top:.37rem;padding:0;}
+  #pratiques .practice-tag:focus-visible {outline:2px solid #315449;outline-offset:2px;}
+}
