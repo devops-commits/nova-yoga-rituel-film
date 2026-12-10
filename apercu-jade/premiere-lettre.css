@@ -1,0 +1,76 @@
+#lettre-jade { display:none; }
+#email1.avec-lettre-jade { background:#f2eee6; padding:clamp(1rem,3vw,2.75rem) 0 4rem; }
+#email1.avec-lettre-jade > .mail-shell { display:none; }
+#email1.avec-lettre-jade > .pl { display:block; }
+.pl { --papier:#faf7f1; --encre:#203f36; --cuivre:#995f42; --sauge:#e3e9df; --rose:#f1e2da; --bord:clamp(1.45rem,7vw,5.4rem); --titre:var(--cg,'Cormorant Garamond',Georgia,serif); max-width:46rem; margin:auto; color:var(--encre); font:1.05rem/1.72 var(--texte-lecture,'Avenir Next',sans-serif); }
+.pl [hidden] { display:none!important; }
+.pl-papier { background:var(--papier); }
+.pl :is(h1,h2,h3,p,blockquote,ul) { color:inherit; margin:0; }
+.pl h1,.pl h2,.pl .pl-echange legend { font:500 clamp(2.15rem,4.4vw,3.3rem)/1.08 var(--titre); }
+.pl h1 { font-size:clamp(3.2rem,7.2vw,4.9rem); }
+.pl p { font:inherit; }
+.pl .pl-kicker,.pl .pl-num { font:600 .8rem/1.5 var(--texte-lecture,sans-serif); text-transform:uppercase; letter-spacing:.16em; color:var(--cuivre); }
+.pl-entete,.pl-cadeau,.pl-signature,.pl-rencontre,.pl-download,.pl-video { text-align:center; }
+.pl-entete { padding:clamp(2.3rem,6vw,4rem) var(--bord) .8rem; background:radial-gradient(ellipse at 50% 48%,var(--lueur,#f9eee7) 0,transparent 60%); }
+.pl-marque { font:600 1rem/1.2 var(--titre); letter-spacing:.27em; }
+.pl-entete img { display:block; width:clamp(11.3rem,43vw,15rem); max-width:100%; height:auto; margin:1.5rem auto 1.2rem; mix-blend-mode:multiply; mask-image:radial-gradient(ellipse at center,#000 48%,transparent 76%); }
+#lettre-jade .pl-entete :is(.pl-kicker,.pl-poeme) { text-align:center; }
+/* Même approche que le surtitre de la deuxième lettre : .18em à .83rem. */
+#lettre-jade .pl-entete .pl-kicker { letter-spacing:.1494rem !important; }
+.pl-entete h1 { margin:.5rem 0 .45rem; }
+.pl .pl-poeme { font:italic 1.55rem/1.35 var(--titre); }
+.pl-filet { display:flex; align-items:center; justify-content:center; gap:6px; margin:1.35rem auto; color:#b78160; }
+.pl-filet i { width:3px; height:3px; background:currentColor; border-radius:50%; }
+.pl-filet::before,.pl-filet::after { content:''; width:2.6rem; border-top:1px solid currentColor; opacity:.8; }
+.pl-mots,.pl-soutiens,.pl-cadeau,.pl-sequences,.pl-signature,.pl-echange,.pl-video,.pl-rencontre { padding:clamp(2.3rem,6vw,4.15rem) var(--bord); }
+.pl-mots { padding-top:1rem; }
+.pl-mots p+p,.pl-garder p+p { margin-top:1em; }
+.pl .pl-bonjour { font:italic 1.65rem/1.3 var(--titre); }
+.pl-soutiens { background:var(--sauge); }
+.pl-soutiens ul { list-style:none; padding:0; margin:1.65rem 0; }
+.pl-soutiens li { position:relative; padding-left:1.6rem; line-height:1.58; margin:1.01rem 0; }
+.pl-soutiens li::before { content:'✦'; position:absolute; left:0; top:.13em; font-size:.8em; color:var(--cuivre); }
+.pl-soutiens blockquote { text-align:center; border-top:1px solid #bdbaa5; padding:1.4rem 0 0; font:italic clamp(1.45rem,3vw,1.85rem)/1.25 var(--titre); }
+.pl-pratique { margin-top:clamp(2.5rem,6vw,4rem); }
+.pl-photo { width:100%; height:auto; display:block; }
+.pl-cadeau { background:linear-gradient(150deg,#f5e8de,var(--rose) 62%,#e9d7cb); }
+.pl-cadeau h2 { margin-top:.6rem; font-size:clamp(2.9rem,6vw,4.4rem); }
+.pl .pl-btn,.pl .pl-lien { display:inline-flex; align-items:center; justify-content:center; gap:.55rem; min-height:44px; padding:.55rem 1.25rem; font:inherit; color:var(--encre); cursor:pointer; }
+.pl .pl-btn { background:var(--encre); color:#fff9ef; border:0; border-radius:3rem; margin:1.35rem auto .75rem; }
+.pl .pl-lien { color:var(--encre); text-underline-offset:.32em; text-decoration:underline; }
+.pl .pl-invite,.pl-download p { font:italic 1.25rem/1.45 var(--titre); }
+.pl #pl-livre,.pl #pl-echange,.pl #pl-video { scroll-margin-top:8rem; }
+.pl-sequence + .pl-sequence { margin-top:2.7rem; }
+.pl-num { display:flex; align-items:center; gap:.8rem; margin-bottom:1rem; }
+.pl-num::after { content:''; width:3.5rem; height:1px; background:#cda88d; }
+.pl-sequence h3 { font:650 clamp(1.48rem,3.1vw,1.85rem)/1.35 var(--titre); }
+.pl-sequence p { font:400 clamp(1.22rem,2.3vw,1.42rem)/1.45 var(--titre); margin-top:.55em; }
+.pl-garder { position:relative; background:var(--sauge); padding:4.5rem var(--bord) 2.8rem; }
+.pl-voiles { position:absolute; top:-1px; left:0; width:100%; height:3.5rem; }
+.pl-etoile { color:var(--cuivre); display:block; text-align:center; margin-bottom:.6rem; }
+.pl-garder h2,.pl-garder p:last-child { text-align:center; }
+.pl-garder p:last-child { font:italic 1.6rem/1.4 var(--titre); margin-top:1.5rem; }
+.pl-download { padding:1.5rem 1rem 2.6rem; background:var(--sauge); }
+.pl-video { margin-top:clamp(2.5rem,6vw,4rem); color:#faf7f1; background:radial-gradient(ellipse at 70% 0,#38564a,#203f36 65%); }
+.pl-video .pl-filet { margin-top:0; }
+.pl-video video { display:block; width:100%; height:auto; margin:1.6rem auto 0; background:transparent; }
+.pl-echange { background:linear-gradient(125deg,#f6ede7,#f1e2da); margin-top:clamp(2rem,4vw,3rem); }
+.pl-echange fieldset { margin:.8rem 0 1.8rem; padding:0; border:0; min-width:0; }
+.pl-echange legend { padding:0; margin:0 0 1rem; }
+.pl-echange fieldset>p { margin:0 0 1rem; }
+.pl-choix { display:flex; gap:.8rem; align-items:baseline; min-height:44px; padding:.5rem 0; cursor:pointer; }
+.pl-choix input { flex:none; width:1.08rem; height:1.08rem; accent-color:#315547; margin:0; }
+.pl-partager { display:block; margin:1rem 0 .5rem; }
+.pl textarea { box-sizing:border-box; display:block; width:100%; background:#fcf8f3; border:1px solid #bdab9c; border-radius:.4rem; padding:.8rem; resize:vertical; font:inherit; color:var(--encre); }
+.pl-echange .pl-invite { margin-top:.85rem; }
+.pl-signature p { max-width:31ch; margin:auto; font:italic clamp(1.65rem,3vw,2rem)/1.33 var(--titre); }
+.pl-signature img { display:block; width:6.4rem; height:auto; margin:1.3rem auto; }
+.pl-rencontre { background:#e9ede5; margin-top:2.4rem; }
+.pl-rencontre h2 { margin:.65rem 0 1rem; }
+.pl-rencontre a { margin-top:.7rem; }
+.pl-apercu { display:flex; flex-wrap:wrap; gap:.5rem 1.3rem; justify-content:center; padding:2.1rem 1rem 0; text-align:center; }
+.pl-apercu p { width:100%; }
+.pl-apercu a { color:inherit; text-underline-offset:.25em; padding:.4rem; }
+.pl :is(a,button,textarea,input):focus-visible { outline:2px solid #935f40; outline-offset:4px; }
+.pl-sequence :is(p,h3),.pl-garder p { white-space:pre-line; }
+.pl-preface { font:italic 1.4rem/1.45 var(--titre); padding:0 0 2rem; }

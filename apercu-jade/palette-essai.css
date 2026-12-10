@@ -1,0 +1,67 @@
+/* Essai sur les invitations uniquement. Le film et les commandes média
+   restent hors de ce périmètre. */
+#accueil, #portes, #questions, #pilote-42[data-parcours="6.5"] {
+  --invitation-noyer: radial-gradient(ellipse 75% 124% at 38% 0%, #60483c 0%, #4b3931 39%, #3b2e25 75%, #2a201b 100%);
+  --invitation-relief: inset 0 1px 0 #f6dab12b, 0 1px 2px #321e1624, 0 5px 12px -5px #40271d59;
+}
+:is(#accueil .welcome-doors, #accueil .home-continuation, #accueil #accompagnement-intro) .btn,
+#portes .aube .aube-entrer,
+#questions .door .door-cta,
+#pilote-42[data-parcours="6.5"] :is(#pilote-deplier, #pilote-formulaire .pilote-btn) {
+  background:var(--invitation-noyer) !important;
+  color:#fffaf0 !important;
+  border:1px solid #735643 !important;
+  border-radius:999px;
+  box-shadow:var(--invitation-relief) !important;
+}
+#accueil .home-continuation :is(#accompagnement-intro .btn.v9-contour,.btn[data-go="bio"],.btn[data-go="testimonials-page"],.instagram-home .btn) {
+  background:transparent !important;
+  border-color:#694c3b !important;
+  color:#412e24 !important;
+  box-shadow:none !important;
+}
+#accueil .home-offers .offer-card>span:last-child, #accueil .bloom .ny-inline-action {color:#553b2c}
+#porte1.entree-cartes .cartes-lecture > .carte-entrer[data-route-choice="6.5"] {
+  background:linear-gradient(155deg,#fffcf6,#f5e9d8);
+  color:#38291f;
+  border:1px solid #eed4b3;
+  box-shadow:0 2px 3px #20150f29,0 6px 16px -6px #150f0b96;
+}
+#pilote-42[data-parcours="6.5"] .pilote-meet button {
+  border-radius:999px;border:1px solid #e1bf99;color:#fff6e8;background:transparent;
+}
+@media (hover:hover) {
+  #accueil .btn:hover, #questions .door:hover .door-cta,
+  #pilote-42[data-parcours="6.5"] .pilote-btn:hover {filter:brightness(1.09)}
+  #accueil .home-continuation :is(#accompagnement-intro .btn.v9-contour,.btn[data-go="bio"],.btn[data-go="testimonials-page"],.instagram-home .btn):hover {
+    background:#724a3210 !important;filter:none;
+  }
+  #pilote-42[data-parcours="6.5"] .pilote-meet button:hover {background:#fff4e813}
+}
+/* Une zone tactile de 44px entoure le contour plus fin du second accès. */
+#portes .aube:not(.proche):not(.approche) .aube-bas {
+  bottom:max(clamp(18px, 2.8svh,32px),env(safe-area-inset-bottom));gap:4px;
+}
+#portes .aube .aube-invite {
+  padding:clamp(21px,2.7svh,26px) .78rem .52rem;
+  min-width:min(76vw,19rem);
+}
+#portes .aube .aube-invite svg {width:74px;height:29px;top:-10px}
+#portes .aube .aube-bas .aube-liste {
+  position:relative; isolation:isolate;
+  background:none; border:none; margin:0 !important;
+  padding:5px 14px;min-height:44px;
+  color:#342118; text-shadow:none;
+  font:600 clamp(13px,3.35vw,14px)/1.35 Mulish,sans-serif;
+}
+#portes .aube .aube-liste::before {
+  content:"";position:absolute;inset:5px 0;z-index:-1;
+  background:rgba(255,247,233,.62);
+  border:1px solid #543927bc;border-radius:999px;
+}
+#portes .aube .aube-liste:is(:hover,:focus-visible)::before {background:#fff5e5de}
+#portes .aube .aube-liste span {margin-left:.18em}
+@media(max-height:650px){
+  #portes .aube:not(.proche):not(.approche) .aube-bas {bottom:max(7px,env(safe-area-inset-bottom));gap:1px}
+  #portes .aube .aube-invite {padding-block:20px 6px}
+}

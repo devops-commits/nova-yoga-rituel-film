@@ -1,0 +1,134 @@
+:is(#cours, #accompagnement, #entreprise) .ny-opening {
+  --opening-paper: #faf7f1;
+  --opening-light: rgba(255,246,225,.66);
+  --opening-veil: url("assets/ouvertures-v11/voiles-entreprise.svg");
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  isolation: isolate;
+  color: #203f36;
+  border: 0;
+  border-radius: 0;
+  padding: clamp(.8rem,2vw,1.5rem) clamp(1.25rem,5vw,4rem) clamp(2rem,5vw,3.75rem);
+  margin: 0;
+  background-color: var(--opening-paper);
+  background-image: radial-gradient(ellipse at 50% 29%,var(--opening-light),transparent 54%),var(--opening-veil);
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening--individuelles {
+  --opening-light: rgba(255,234,224,.64);
+  --opening-veil: url("assets/ouvertures-v11/voiles-individuelles.svg");
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening--collectifs {
+  --opening-light: rgba(224,236,213,.68);
+  --opening-veil: url("assets/ouvertures-v11/voiles-collectifs.svg");
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening a {
+  color: #203f36;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .22em;
+  font-family: var(--texte-lecture), sans-serif;
+  line-height: 1.4;
+  max-width: 100%;
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening-return {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-size: .92rem;
+  text-decoration: underline;
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening .ny-opening-symbol {
+  width: min(100%, 26rem);
+  height: clamp(8.5rem,17vw,11.5rem);
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  margin: .1rem auto .65rem;
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening .ny-opening-label {
+  margin: 0 auto .65rem;
+  font: 600 .84rem/1.5 var(--texte-lecture),sans-serif !important;
+  color: #76503f;
+  text-transform: uppercase;
+  letter-spacing: .16em !important;
+  text-align: center;
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening h1 {
+  margin: 0 auto;
+  max-width: 19ch;
+  font: 500 clamp(2.6rem,5vw,4.6rem)/1.03 var(--cg),Georgia,serif;
+  letter-spacing: -.025em;
+  color: #203f36;
+  text-wrap: balance;
+  text-align: center;
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening .ny-opening-subtitle {
+  margin: .75rem auto .25rem;
+  max-width: 40ch;
+  color: #655148;
+  font: italic 500 clamp(1.35rem,2vw,1.85rem)/1.35 var(--cg),Georgia,serif !important;
+  text-wrap: balance;
+  text-align: center;
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  height: 1.15rem;
+  margin: .75rem auto 1.05rem;
+  color: #a26d50;
+  font: 400 .74rem/1 Georgia,serif;
+  letter-spacing: .12em;
+}
+.ny-opening-divider::before, .ny-opening-divider::after {
+  content: "";
+  width: 2.35rem;
+  height: 1px;
+  background: linear-gradient(90deg,transparent,#b78160);
+}
+.ny-opening-divider::after { transform: rotate(180deg); }
+:is(#cours, #accompagnement, #entreprise) .ny-opening-primary {
+  display: inline-block;
+  padding: .8rem 1.55rem;
+  min-height: 2.75rem;
+  border: 1px solid #446459;
+  border-radius: 2rem;
+  background: rgba(250,247,241,.68);
+  color: #203f36;
+  text-decoration: none;
+  font-size: 1.04rem;
+  font-weight: 600;
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening-primary:hover {
+  background: #faf7f1;
+  border-color: #203f36;
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: .25rem auto 0;
+  min-height: 2.75rem;
+  color: #304e43;
+  text-decoration: underline;
+  font-size: .96rem;
+}
+:is(#cours, #accompagnement, #entreprise) .ny-opening a:focus-visible {
+  outline: 3px solid #875b43;
+  outline-offset: 4px;
+}
+@media (max-width: 32rem) {
+  :is(#cours, #accompagnement, #entreprise) .ny-opening {
+    padding-inline: clamp(1rem,4vw,1.35rem);
+  }
+  :is(#cours, #accompagnement, #entreprise) .ny-opening-primary {
+    padding-inline: 1rem;
+  }
+}

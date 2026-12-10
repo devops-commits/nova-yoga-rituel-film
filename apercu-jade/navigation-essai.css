@@ -1,0 +1,104 @@
+.site-header.ny-nav-essai {
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  grid-template-areas: "brand rubriques contact";
+  column-gap: clamp(.7rem, 2.5vw, 2.5rem);
+}
+.ny-nav-essai > .brand {grid-area: brand}
+.ny-nav-essai > .main-nav {grid-area: rubriques; justify-content: center}
+.ny-nav-essai > .version {display: none}
+.ny-nav-essai > .progress {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  justify-content: center;
+  pointer-events: none;
+}
+.ny-nav-essai .ny-header-contact {
+  grid-area: contact;
+  justify-self: end;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: #244a3d;
+  font: 600 .9375rem/1.25 var(--texte-lecture, "Avenir Next", sans-serif);
+  text-decoration: underline;
+  text-underline-offset: .28em;
+  text-decoration-color: #87998c;
+}
+.ny-nav-essai :is(button, summary, .ny-header-contact):focus-visible {
+  outline: 2px solid #386353;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+@media (min-width: 46.001rem) and (max-width: 64rem) {
+  .ny-nav-essai.site-header {padding-inline: .9rem; column-gap: .7rem}
+  .ny-nav-essai > .main-nav {gap: clamp(.35rem, 1.25vw, 1rem)}
+}
+@media (max-width: 46rem) {
+  .site-header.ny-nav-essai,
+  .site-header.ny-nav-essai.is-condensed {
+    grid-template-columns: minmax(0,1fr) auto;
+    grid-template-areas: "brand contact" "rubriques rubriques";
+    gap: 0 .65rem;
+    padding: 2px max(.8rem, env(safe-area-inset-right)) 2px max(.8rem, env(safe-area-inset-left));
+  }
+  .ny-nav-essai > .brand {justify-self: start; min-height: 44px}
+  .ny-nav-essai > .main-nav {
+    width: 100%;
+    min-width: 0;
+    grid-column: 1 / -1;
+    position: relative;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .25rem;
+    overflow: visible;
+    padding: 0;
+    border-top: 1px solid #d4d9cf;
+  }
+  .ny-nav-essai .main-nav button,
+  .ny-nav-essai .main-nav summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin: 0;
+    padding: .2rem .15rem;
+    border: 0;
+    color: #294b3d;
+    font: 600 .9375rem/1.35 var(--texte-lecture, "Avenir Next", sans-serif);
+    cursor: pointer;
+  }
+  .ny-nav-essai .ny-menu-plus {margin:0; padding:0; border:0; background:transparent}
+  .ny-nav-essai .ny-menu-plus summary {gap:.4rem; list-style:none}
+  .ny-nav-essai .ny-menu-plus summary::-webkit-details-marker {display:none}
+  .ny-nav-essai .ny-menu-plus summary::after {
+    content:"";
+    width:.42rem;
+    height:.42rem;
+    border-right:1.5px solid currentColor;
+    border-bottom:1.5px solid currentColor;
+    transform:translateY(-2px) rotate(45deg);
+  }
+  .ny-nav-essai .ny-menu-plus[open] summary::after {transform:translateY(2px) rotate(225deg)}
+  .ny-nav-essai .ny-menu-rubriques {
+    position:absolute;
+    inset-inline-end:0;
+    top:100%;
+    z-index:2;
+    width:min(16rem,100%);
+    max-height:55dvh;
+    overflow:auto;
+    padding:.35rem .85rem;
+    background:#fbf8f2;
+    border:1px solid #c1cdc0;
+    border-radius:0 0 .4rem .4rem;
+    box-shadow:0 8px 18px #223a301b;
+  }
+  .ny-nav-essai .ny-menu-rubriques button {
+    width:100%;
+    white-space:normal;
+    text-align:start;
+  }
+  .ny-nav-essai .ny-menu-rubriques button + button {border-top:1px solid #e0e4da}
+  .ny-nav-essai .ny-menu-rubriques button::after {content:none}
+}

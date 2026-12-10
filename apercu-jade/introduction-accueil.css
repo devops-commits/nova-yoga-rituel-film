@@ -1,0 +1,83 @@
+.introduction-accueil #accueil::before,
+.introduction-accueil #accueil::after {
+  content: none;
+}
+
+.introduction-accueil #accueil > .welcome-inner:first-child {
+  width: 100%;
+  padding: clamp(56px, 8vw, 112px) clamp(22px, 6vw, 80px) clamp(56px, 7vw, 96px);
+  background: linear-gradient(180deg, #edddd0, #f8efe6 40%, #f8f2e9);
+}
+
+.introduction-accueil #accueil > .welcome-inner > .welcome-copy {
+  max-width: 46rem;
+  color: #4a352a;
+}
+
+html.nova-type.introduction-accueil #accueil .welcome-copy .introduction-lead,
+html.nova-type.introduction-accueil #accueil .welcome-copy .introduction-paragraph,
+html.nova-type.introduction-accueil #accueil .welcome-doors .introduction-invitation {
+  margin-block: 0;
+  color: #4a352a;
+  font-family: var(--mu) !important;
+  font-size: clamp(1.05rem, .99rem + .27vw, 1.21rem) !important;
+  line-height: 1.65 !important;
+  text-wrap: pretty;
+}
+
+html.nova-type.introduction-accueil #accueil .welcome-copy .introduction-lead {
+  max-width: 44ch;
+  color: #604a3d;
+  text-wrap: balance;
+}
+
+.introduction-accueil #accueil .welcome-copy .breath {
+  max-width: 23ch;
+  margin: clamp(27px, 4vw, 52px) auto clamp(23px, 3.5vw, 42px);
+  color: #492f24;
+  font: 500 clamp(2.05rem, 5.2vw, 4.1rem)/1.07 var(--cg);
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+html.nova-type.introduction-accueil #accueil .welcome-copy .introduction-paragraph {
+  max-width: 42ch;
+}
+
+html.nova-type.introduction-accueil #accueil .welcome-copy .introduction-paragraph + .introduction-paragraph {
+  margin-block-start: .55em !important;
+}
+
+.introduction-accueil #accueil .welcome-copy .welcome-doors {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  max-width: 37rem;
+  margin-top: clamp(29px, 4vw, 49px);
+}
+
+.introduction-accueil #accueil .welcome-doors .introduction-invitation {
+  max-width: 45ch;
+  text-wrap: balance;
+}
+
+.introduction-accueil #accueil .welcome-doors .btn {
+  width: fit-content;
+  max-width: 100%;
+  min-height: 48px;
+  padding: .65rem 1.35rem;
+  background: #35574a;
+  border-color: #35574a;
+  color: #fffaf0 !important;
+}
+
+.introduction-accueil #accueil .welcome-doors .btn:is(:hover, :focus-visible) {
+  background: #264537;
+  border-color: #264537;
+}
+
+@media (max-width: 600px) {
+  .introduction-accueil #accueil > .welcome-inner:first-child {
+    padding-block: 46px 48px;
+  }
+}

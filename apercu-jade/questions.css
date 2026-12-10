@@ -1,0 +1,28 @@
+#portes .aube .aube-liste {
+  border:1px solid #264739a8;
+  border-radius:40px;
+  min-height:44px;
+  padding:8px 18px;
+  background:rgba(255,249,239,.8);
+  color:#183e33;
+  font:600 clamp(13px,3.55vw,15px)/1.35 Mulish,sans-serif;
+  text-shadow:none;
+  text-decoration:none;
+  max-width:calc(100% - 24px);
+}
+#portes .aube-liste span {margin-left:.3em}
+#portes .aube:not(.proche):not(.approche) .aube-liste {margin-top:7px}
+#portes .aube .aube-liste:hover {background:#fffaf0}
+#portes .aube .aube-liste:focus-visible,#questions .retour-immersion:focus-visible {outline:3px solid #183e33;outline-offset:3px}
+#portes > .page {padding-bottom:0}
+#portes .jade-origine {margin-bottom:0}
+#questions.active {background:#f7f4ed;padding:0}
+#questions > .page {padding-block:clamp(24px,4vw,48px) 60px}
+#questions .retour-immersion {min-height:44px;text-align:left;color:#29493f}
+#questions .retour-immersion:last-child {display:block;margin:36px auto 0}
+#questions #titre-questions:focus {outline:none}
+@media(max-width:540px){
+ #portes .aube:is(.proche,.approche) .aube-bas{flex-direction:column;gap:6px}
+ #portes .aube:is(.proche,.approche) .aube-bas button{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){#questions.active{animation:none}}

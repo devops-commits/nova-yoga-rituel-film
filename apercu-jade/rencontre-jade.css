@@ -1,0 +1,44 @@
+#hero .hero-mark{clip-path:inset(0 0 17% 0)}
+.jade-caps,.jade-nom{font:500 13px/1.5 Mulish,sans-serif;letter-spacing:.21em;color:#f4d8b5;text-align:center}
+#hero .jade-nom{position:absolute;top:calc(13px + var(--mark)*.65);width:100%;font-size:clamp(10px,1vw,12px);letter-spacing:.18em}
+#hero.hero{--reserve:calc(var(--mark)*.65 + 44px)}
+#hero .hero-message{position:absolute;top:58%;left:50%;transform:translate(-50%,-50%);width:100%;padding:0 16px;text-align:center;text-shadow:0 1px 5px #1c110b,0 2px 18px #241c17}
+#hero h1.hero-question{font-size:clamp(46px,6.9vw,108px);max-width:100%;margin:clamp(16px,3svh,32px) auto 0;line-height:1.02;text-shadow:0 2px 6px #211610bc,0 3px 25px #211610}
+#hero .hero-answer{max-width:none;margin:16px auto 0;font-size:clamp(23px,3.3vw,49px);color:#f9ddba;text-shadow:inherit}
+#hero .jade-caps{font-size:clamp(11px,1.15vw,16px);letter-spacing:.24em}
+#hero .hero-film-controls{inset-inline:6px}
+@media(max-width:680px){
+ #hero .hero-message{top:57%}
+ #hero h1.hero-question{font-size:clamp(40px,11.8vw,60px);max-width:13ch}
+ #hero .hero-answer{font-size:clamp(20px,5.7vw,32px)}
+ #hero .jade-caps{letter-spacing:.15em}
+}
+@media(max-height:550px){#hero .hero-message{top:56%}#hero h1.hero-question{font-size:36px;margin-top:8px}#hero .hero-answer{margin-top:7px}}
+body footer.footer,#portes .jade-origine{background:radial-gradient(ellipse at 48% 24%,#503d33 0%,#332620 53%,#231b17 100%);color:#fff7ec;text-align:center}
+body footer.footer,body footer.footer .footer-signature{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+body footer.footer{padding:68px 18px 42px;border:0}
+body footer.footer .footer-signature{margin:0;width:100%}
+.footer .jade-devise{font:italic 500 clamp(28px,3.2vw,44px)/1.2 "Cormorant Garamond",serif;color:#f6dab7}
+body footer.footer .jade-caps{font-size:11px}
+body footer.footer a,body footer.footer summary,body footer.footer p{color:#f9e6d3}
+body footer.footer a{font-size:16px;margin-top:14px}
+body footer.footer details{width:min(100%,620px);border-top:1px solid #e8c69f44;padding-top:22px;font-size:14px}
+body footer.footer details p{text-align:left}
+#portes .jade-origine{width:100vw;margin:0 calc(50% - 50vw) 60px;padding:clamp(48px,6vw,92px) 24px;display:grid;align-items:center;justify-content:center;grid-template-columns:minmax(0,510px) min(30vw,308px);column-gap:7vw;row-gap:30px}
+#portes .jade-texte{align-self:end}
+#portes .jade-origine h2{color:#fff8ee;font:500 clamp(38px,4.4vw,62px)/1.06 "Cormorant Garamond",serif;letter-spacing:-.02em;margin:19px auto 26px;text-wrap:balance}
+#portes .jade-origine p{color:#fff6e9;font:400 clamp(16px,1.35vw,19px)/1.7 Mulish,sans-serif;margin:16px auto 0;text-wrap:pretty}
+.jade-film{grid-area:1/2/3/3;position:relative;width:100%;box-shadow:0 14px 40px #120c094d;border-radius:22px;overflow:hidden}
+#portes .jade-film video{display:block;width:100%;height:auto;aspect-ratio:512/910;object-fit:contain}
+.jade-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#30221dcd;color:ivory;border-radius:50%;border:1px solid #eed1b0;width:64px;height:64px;font-size:21px;padding-left:9px}
+.jade-play[hidden]{display:none}
+#portes #skip-doors-video{align-self:start;justify-self:center;border:1px solid #e3c3a0;color:#ffefdd;background:transparent;border-radius:50px;padding:14px 24px;margin:0}
+#portes #skip-doors-video:hover{background:#ffffff16}
+@media(max-width:800px){
+ #portes .jade-origine{grid-template-columns:minmax(0,510px);padding-inline:22px}
+ .jade-film{grid-area:auto;width:min(100%,310px,38svh);justify-self:center}
+}
+#portes{overflow-x:clip}
+#portes .jade-origine{padding-inline:max(30px,5vw)}
+body #portes .jade-origine #skip-doors-video.btn.ghost,body footer.footer a.ny-inline-action,body footer.footer details summary,body footer.footer details p{color:#ffefdd!important;-webkit-text-fill-color:#ffefdd!important}
+#portes .jade-origine p{text-align:center}

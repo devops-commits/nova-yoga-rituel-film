@@ -1,0 +1,28 @@
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorantgaramond-italic.ttf);font-style:italic;font-weight:300 700;font-display:swap}
+@font-face{font-family:Mulish;src:url(fonts/mulish.ttf);font-weight:200 1000;font-display:swap}
+@font-face{font-family:Mulish;src:url(fonts/mulish-italic.ttf);font-style:italic;font-weight:200 1000;font-display:swap}
+@font-face{font-family:"Pinyon Script";src:url(fonts/pinyonscript.ttf);font-weight:400;font-display:swap}
+/* Scoped to the review copy. Existing logo, SVG signature, colors and geometry stay intact. */
+html.essai {--cg:"Cormorant Garamond",Georgia,serif;--mu:Mulish,Arial,sans-serif}
+.essai :is(main,.screen,footer) :is(p,li,dd,dt,figcaption,label,textarea,input,select,.script,.practice-tag-copy,.accordion-teaser),.essai .screen{font-family:var(--mu)!important}
+.essai .screen :is(p,li,.practice-tag-copy,.accordion-teaser){font-weight:400;line-height:1.62}
+.essai :is(button:not(.brand),a,.eyebrow,.kicker,.letter-label,.main-nav,.back,.btn,.door-cta,.accordion-action,.letter-action,.screen small){font-family:var(--mu)!important}
+.essai :is(button:not(.brand),a,.main-nav button,.letter-label,.door-cta,.back,.btn,.eyebrow,.accordion-action){font-weight:600}
+.essai .screen :is(h1,h2,h3,h4,summary,.accordion-title,.fragment-quote,.opening,.question,.breath,.practice-tag-title,blockquote){font-family:var(--cg)!important;font-weight:500;letter-spacing:-.014em;text-wrap:pretty}
+.essai .screen :is(.fragment-quote,blockquote){font-weight:400}
+.essai .screen :is(.accordion-teaser,.accordion-action){font-family:var(--mu)!important}
+.essai #hero h1.lake-heading{font-family:var(--cg)!important;font-weight:500}
+/* Keep the approved hero as an independent option. */
+.essai.hero-original #hero h1.lake-heading{font-family:var(--home-sans)!important;font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+.essai #hero h1.lake-heading{letter-spacing:-.025em;text-wrap:balance}
+@media(max-width:600px){
+.essai .screen :is(.source-copy,.bio-copy,.foundation,.offer-card,.reading,.script,.practice-step,.carnet-chapter) p,.essai .practice-tag-copy{font-size:max(1rem,1em);line-height:1.6}
+.essai .screen :is(h1,h2,h3,summary,.accordion-title){overflow-wrap:normal;hyphens:manual}
+}
+
+.essai.hero-regular #hero h1.lake-heading{font-weight:400}
+/* Dans le carnet, distinguer le geste de lecture du titre du chapitre. */
+.essai .screen :is(.carnet-written,.carnet-practice-full) > summary{font-family:var(--mu)!important;font-weight:600;font-size:1rem;line-height:1.5;letter-spacing:normal}
+.essai #carnet .carnet-written-copy p{font-size:1.0625rem;line-height:1.7}
+.essai .screen .practice-tag-link{font-family:var(--mu)!important;font-weight:600}
