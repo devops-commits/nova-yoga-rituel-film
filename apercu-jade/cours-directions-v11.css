@@ -1,0 +1,31 @@
+#cours { padding:0; background:#faf7f1; color:#203f36; }
+#cours .cours-lecture { width:min(100%,52rem); margin:auto; padding:clamp(1.5rem,4vw,3rem) clamp(1rem,4vw,2.5rem) clamp(3.5rem,7vw,6rem); }
+#cours .ny-cours-infos { background:#e3e9df; padding:clamp(1.35rem,4.5vw,3rem); margin:0; }
+#cours .cours-lecture h2 { font:500 clamp(1.95rem,4vw,2.8rem)/1.15 var(--cg),Georgia,serif; text-wrap:balance; }
+#cours .cours-lecture p, #cours .cours-lecture li { font-size:1.06rem; line-height:1.68; }
+#cours .ny-cours-infos h2 { margin:0 0 1rem; }
+#cours .ny-cours-infos ul { list-style:none; padding:0; margin:1.1rem 0; }
+#cours .ny-cours-infos li { padding:.5rem 0; border-bottom:1px solid #b9c6bb; }
+#cours .ny-cours-infos .reader-actions { display:flex; flex-wrap:wrap; gap:.75rem; }
+#cours .ny-cours-infos .btn { margin:0; text-decoration:none; }
+#cours .ny-course-more { border-top:1px solid #b9c6bb; margin:1.25rem 0 0; }
+#cours .ny-course-more > summary { display:flex; align-items:center; justify-content:space-between; gap:.8rem; list-style:none; }
+#cours .ny-course-more > summary::-webkit-details-marker { display:none; }
+#cours .ny-course-more > summary::after { content:'+'; font:400 1.35rem/1 Georgia,serif; }
+#cours .ny-course-more[open] > summary::after { content:'−'; }
+#cours .cours-recit { max-width:60ch; margin:clamp(2.75rem,6vw,5.5rem) auto 0; }
+#cours .cours-recit p { margin:.95em 0; }
+#cours .cours-recit .lead { font:500 clamp(2rem,4.5vw,3.1rem)/1.2 var(--cg),Georgia,serif !important; color:#203f36; }
+#cours .cours-recit h2 { padding-top:1.2rem; border-top:1px solid #cbbba8; margin:clamp(2rem,4vw,3rem) 0 1rem; }
+#cours [tabindex="-1"], #entreprise #interventions-entreprise { scroll-margin-top:9rem; }
+#cours :is(a,summary):focus-visible { outline:3px solid #855836; outline-offset:4px; }
+
+#accompagnement #sept-directions .direction { padding:clamp(1rem,3vw,1.65rem); gap:clamp(1.25rem,3vw,2rem); }
+#accompagnement #sept-directions .direction-art { width:clamp(8rem,13vw,10rem); height:auto; background:transparent; border:0; box-shadow:none; }
+#accompagnement #sept-directions .direction h3, #accompagnement #sept-directions .direction .subtitle { text-align:center; }
+#accompagnement #sept-directions .direction div > p:last-child { text-align:left; margin:.7em 0 0; }
+@media(max-width:680px) {
+  #cours .ny-cours-infos .reader-actions { display:grid; }
+  #accompagnement #sept-directions .direction { display:block; }
+  #accompagnement #sept-directions .direction-art { width:clamp(7.5rem,34vw,9rem); margin:0 auto .9rem; }
+}

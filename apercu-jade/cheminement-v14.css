@@ -1,0 +1,46 @@
+#accompagnement #chapitre-cheminement {
+  padding:0; background:#faf7f1; overflow:clip;
+}
+#chapitre-cheminement .head {
+  padding:clamp(1.4rem,3.7vw,3rem) clamp(1.1rem,4vw,2.75rem) 1rem;
+  background:linear-gradient(#f1e2da 62%,#faf7f1);
+}
+#chapitre-cheminement .head .symbol { display:block; }
+#chapitre-cheminement .head .v14-separateur { width:9rem; margin:1rem auto .25rem; }
+#chapitre-cheminement .head .lead, #chapitre-cheminement .movement .phrase, #chapitre-cheminement .prose .phrase {
+  font:italic 500 clamp(1.38rem,2.65vw,1.85rem)/1.4 var(--cg),Georgia,serif !important;
+  color:#715445; text-align:center; max-width:44ch; margin:1.55rem auto; text-wrap:balance;
+}
+#chapitre-cheminement .head .lead { margin:1rem auto; }
+#accompagnement #chapitre-cheminement details { margin:0; }
+#chapitre-cheminement .outer { padding-bottom:clamp(1.4rem,3vw,2.4rem); }
+#chapitre-cheminement .open-label,
+#chapitre-cheminement details[open] > summary .closed-label { display:none; }
+#chapitre-cheminement details[open] > summary .open-label { display:inline; }
+#chapitre-cheminement .prose, #chapitre-cheminement .movement {
+  text-align:left; width:min(100%,48rem); margin-inline:auto; padding:clamp(1.35rem,4vw,3rem);
+}
+#chapitre-cheminement .movement p, #chapitre-cheminement .prose p { max-width:62ch; margin:0 auto 1em; }
+#chapitre-cheminement .movement > :last-child, #chapitre-cheminement .prose > :last-child { margin-bottom:0; }
+#chapitre-cheminement .movement > img { width:min(100%,14.4rem); height:7.25rem; object-fit:contain; margin:0 auto 1.25rem; }
+#chapitre-cheminement .movement h3 { text-align:center; font-size:clamp(1.9rem,3.7vw,2.55rem); margin:0 auto 1.2rem; }
+#chapitre-cheminement .movement.m3 h3 { text-align:left; }
+#chapitre-cheminement .more > summary { margin-bottom:.5rem; }
+#chapitre-cheminement .m2, #chapitre-cheminement .m4, #chapitre-cheminement .closing {
+  width:min(calc(100% - 1.7rem),48rem); border-radius:.9rem; margin-block:1.4rem;
+}
+#chapitre-cheminement .m2 { background:#efe8d6; }
+#chapitre-cheminement .m4 { background:#e3e9df; }
+#chapitre-cheminement .practice { display:flex; align-items:flex-start; gap:.9rem; margin:1rem auto; padding:1rem; border-radius:.7rem; }
+#chapitre-cheminement .practice img { width:2.35rem; height:2.35rem; object-fit:contain; flex:none; margin:.12rem 0 0; }
+#chapitre-cheminement .practice h4 { font-size:1.55rem; margin:0 0 .4rem; }
+#chapitre-cheminement .practice p { margin:0; }
+#chapitre-cheminement .closing { background:#203f36; color:#faf7f1; }
+#chapitre-cheminement .closing > img { height:9rem; }
+#chapitre-cheminement .closing :is(h3,p,a) { color:inherit; }
+#chapitre-cheminement .closing .phrase { color:#f2d9be; }
+#chapitre-cheminement .movement a, #chapitre-cheminement .v14-propositions { display:block; width:fit-content; padding:.6rem 0; color:inherit; text-decoration:underline; text-underline-offset:.22em; }
+#chapitre-cheminement .v14-propositions { margin:.5rem auto 0; }
+#chapitre-cheminement .end-control { cursor:pointer; margin:.5rem auto; padding:.7rem 1rem; max-width:100%; border:1px solid #486759; border-radius:2rem; color:#203f36; font:inherit; background:transparent; }
+#chapitre-cheminement .end-control[hidden] { display:none; }
+#chapitre-cheminement button:focus-visible { outline:3px solid #855836; outline-offset:4px; }
