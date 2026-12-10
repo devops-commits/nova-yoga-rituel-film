@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-29",
+  "note": "Les textes communs complètent les 36 textes miroirs. Les slogans sont destinés à la planche, pas à remplacer les sous-titres ou textes existants.",
+  "directions": [
+    {
+      "id_reference": "01_revenir",
+      "nom": "Revenir",
+      "sous_titre": "Revenir à soi et retrouver ses appuis",
+      "phrase_sensible": "Où suis-je ?",
+      "texte_explicatif": "Retrouver un contact plus perceptible avec le corps, le souffle, le rythme et ce qui compte aujourd’hui, sans chercher un noyau intérieur figé.",
+      "phrase_planche": "Retrouver ses appuis.",
+      "couleur_indicative": "#E3E9DF"
+    },
+    {
+      "id_reference": "02_se_deposer",
+      "nom": "Se déposer",
+      "sous_titre": "S’apaiser et se déposer",
+      "phrase_sensible": "Ne plus avoir, pendant un instant, à tout tenir.",
+      "texte_explicatif": "Rencontrer un espace où le corps, le souffle et l’attention peuvent éprouver un peu moins d’effort, sans chercher à faire le vide ni à atteindre un état particulier.",
+      "phrase_planche": "Habiter sa présence.",
+      "couleur_indicative": "#F0E0D9"
+    },
+    {
+      "id_reference": "03_retrouver_elan",
+      "nom": "Retrouver l’élan",
+      "sous_titre": "Retrouver une disponibilité au vivant et au mouvement",
+      "phrase_sensible": "Retrouver suffisamment de disponibilité pour percevoir ce qui persiste, se rallume ou devient possible.",
+      "texte_explicatif": "Remettre progressivement du mouvement là où quelque chose s’est immobilisé, sans imposer une progression ni une destination.",
+      "phrase_planche": "Laisser renaître le mouvement.",
+      "couleur_indicative": "#F0E1C8"
+    },
+    {
+      "id_reference": "04_voir_plus_clair",
+      "nom": "Voir plus clair",
+      "sous_titre": "Clarifier et discerner",
+      "phrase_sensible": "Distinguer plus finement ce qui est là, tout en laissant une place à l’inconnu.",
+      "texte_explicatif": "Créer suffisamment d’espace pour observer, différencier et discerner, sans transformer toute nuance en décision immédiate.",
+      "phrase_planche": "Affiner son regard.",
+      "couleur_indicative": "#DBE4DF"
+    },
+    {
+      "id_reference": "05_traverser",
+      "nom": "Traverser",
+      "sous_titre": "Habiter les passages et les transitions",
+      "phrase_sensible": "Rester suffisamment en contact avec soi lorsque le chemin n’est pas encore entièrement visible.",
+      "texte_explicatif": "Reconnaître ce qui s’efface, ce qui demeure et ce qui apparaît, sans devoir immédiatement donner un sens au changement ni savoir vers où il nous conduit.",
+      "phrase_planche": "Habiter ce qui change.",
+      "couleur_indicative": "#EFDDD0"
+    },
+    {
+      "id_reference": "06_s_ouvrir",
+      "nom": "S’ouvrir",
+      "sous_titre": "Retrouver une relation plus fine avec le sensible",
+      "phrase_sensible": "Laisser le monde nous rejoindre, sans cesser de sentir ce qui se passe en nous.",
+      "texte_explicatif": "Percevoir plus finement une sensation, une émotion, une présence ou une résonance, sans chercher à l’intensifier ni à l’interpréter immédiatement.",
+      "phrase_planche": "Laisser le monde nous rejoindre.",
+      "couleur_indicative": "#E5DDE7"
+    },
+    {
+      "id_reference": "07_s_accueillir",
+      "nom": "S’accueillir",
+      "sous_titre": "Développer une relation plus juste avec soi",
+      "phrase_sensible": "Rencontrer plus justement ce qui est déjà là, sans devoir d’abord se corriger.",
+      "texte_explicatif": "Accorder une place à ses émotions, à ses fragilités et à ses mouvements parfois contradictoires, sans devoir les résoudre ni renoncer à évoluer.",
+      "phrase_planche": "Faire une place à ce que l’on est.",
+      "couleur_indicative": "#EFDFD5"
+    }
+  ]
+}
